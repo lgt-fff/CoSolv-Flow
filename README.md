@@ -18,19 +18,44 @@ Inference-time adversarial traffic guidance that minimizes ego clearance often t
 
 ---
 
-## Main Benchmark Highlights (300 Interactive WOMD Scenarios)
+## Main Benchmark Results (300 Interactive WOMD Scenarios, Paper Table II & Table IV)
 
-Evaluated across 300 interactive Waymo Open Motion Dataset (WOMD) validation scenarios under both a **Nested Frenet MPC Oracle** and the independent **Waymax Native IDM** planner (paired initial noise, $\alpha = 5$):
+Evaluated across 300 interactive Waymo Open Motion Dataset (WOMD) validation scenarios under both a **Nested Frenet MPC Oracle** and the independent **Waymax Native IDM** planner (paired per-scenario seeds and initial noise, $\alpha = 5$):
 
-| Configuration | Backbone NFE | Oracle *Risk&Solv* (%) | Oracle Dead-Ends | IDM *Risk&Solv* (%) | Leader-Window BG Overlap (%) | Gen. Speedup vs. DDPM-50 |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| VBD-DDPM-50 (Unguided) | 50 | 45.7 | 127 | 31.3 | 5.6 | 1.00× |
-| VBD-DDIM-8 (Unguided) | 8 | 47.7 | 110 | 32.0 | 5.6 | 6.24× |
-| CFM-$x_1$-E8 (Unguided) | 8 | 47.0 | 115 | 31.7 | 5.7 | 6.38× |
-| CFM-$x_1$-E8 + Soft-Penalty ($\alpha=5$) | 8 | 44.3 | 120 | 32.0 | 15.0–16.1 | 3.61× |
-| **CFM-$x_1$-E8 + CoSolv-CBF ($\alpha=5$)** | **8** | **64.7 (+20.3 pp)** | **59 (-50.8%)** | **55.3 (+23.3 pp)** | **9.2–9.3** | **3.19×** |
-| VBD-DDIM-8 + CoSolv-CBF ($\alpha=5$) | 8 | 56.3 | 89 | 49.0 | 9.2–10.3 | 3.13× |
-| CFM-$x_1$-E4 + CoSolv-CBF ($\alpha=5$, Fast 4-step) | 4 | 57.0 *(Top-100)* | — | — | — | **8.72×** |
+### Nested Frenet MPC Oracle ($N = 300$)
+
+| Method | RiskHit ($<2\,$m) $\uparrow$ | **Risk&Solv (Joint)** $\uparrow$ | Solved $\uparrow$ | Ego Coll $\downarrow$ | Ego Safe $\uparrow$ | Unsolv. Count $\downarrow$ | Ldr-BG $\downarrow$ | Delta (m) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| VBD-DDPM-50 (Unguided) | 81.7% | 54.0% | 72.0% | 25.3% | 73.3% | 57 | 10.3% | 0.000 |
+| VBD-DDIM-8 (Unguided) | 79.3% | 54.0% | 73.7% | 23.3% | 75.3% | 59 | 9.8% | 0.000 |
+| CFM-$x_1$-E8 (Unguided) | 79.3% | 51.7% | 71.3% | 25.0% | 74.0% | 68 | 10.3% | 0.000 |
+| CFM-$x_1$-E8 + Hard-Coll | 85.0% | 38.3% | 52.3% | 44.0% | 55.3% | 113 | 13.3% | 0.328 |
+| CFM-$x_1$-E8 + Soft-Penalty | **87.7%** | 37.7% | 49.0% | 47.3% | 52.0% | 120 | 15.0% | 0.389 |
+| **CFM-$x_1$-E8 + CoSolv-CBF** | **87.7%** | **58.0% (+20.3 pp)** | **69.3%** | **25.7%** | **72.7%** | **59 (-50.8%)** | **9.3%** | 0.393 |
+| VBD-DDIM-8 + CoSolv-CBF | 87.0% | 55.3% | 67.7% | 29.0% | 69.7% | 69 | 10.6% | 0.388 |
+
+### Waymax Native IDM Planner ($N = 300$)
+
+| Method | RiskHit ($<2\,$m) $\uparrow$ | **Risk&Solv (Joint)** $\uparrow$ | Solved $\uparrow$ | Ego Coll $\downarrow$ | Ego Safe $\uparrow$ | Ldr-BG $\downarrow$ | Delta (m) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| VBD-DDIM-8 (Unguided) | 80.3% | 54.3% | 71.0% | 19.7% | 72.0% | 9.5% | 0.000 |
+| CFM-$x_1$-E8 (Unguided) | 80.0% | 51.0% | 67.7% | 22.7% | 69.0% | 10.3% | 0.000 |
+| CFM-$x_1$-E8 + Hard-Coll | 86.0% | 36.0% | 46.7% | 45.0% | 48.7% | 14.5% | 0.294 |
+| CFM-$x_1$-E8 + Soft-Penalty | **88.3%** | 32.0% | 40.7% | 51.3% | 42.7% | 16.1% | 0.351 |
+| **CFM-$x_1$-E8 + CoSolv-CBF** | 85.3% | 55.3% (+23.3 pp) | 66.7% | 23.3% | 69.0% | **9.2%** | 0.351 |
+| VBD-DDIM-8 + CoSolv-CBF | 84.0% | **56.0%** | **68.0%** | **22.7%** | **69.7%** | **9.2%** | 0.362 |
+
+### Single-GPU Runtime Highlights (Isolated RTX 3090, Paper Table IV)
+
+| Configuration | NFE | Total Gen. (ms/replan) | Speedup vs. DDPM-50 | Top-100 Oracle (Trig / R&S / Solv) |
+| :--- | :---: | :---: | :---: | :---: |
+| VBD-DDPM-50 (Unguided) | 50 | 3803.4 | 1.00× | 82 / 53 / 70% |
+| VBD-DDIM-8 (Unguided) | 8 | 609.1 | 6.24× | 78 / 54 / 74% |
+| CFM-$x_1$-E8 (Unguided) | 8 | 596.3 | 6.38× | 77 / 53 / 74% |
+| CFM-$x_1$-E4 + CoSolv-CBF ($\alpha=5$) | 4 | 436.3 | **8.72×** | 77 / 57 / 79% |
+| CFM-$x_1$-E8 + CoSolv-CBF (Fast, $\alpha=5$) | 8 | 862.3 | 4.41× | 82 / 60 / 77% |
+| **CFM-$x_1$-E8 + CoSolv-CBF (Default, $\alpha=5$)** | **8** | **1194.0** | **3.19×** | **86 / 66 / 79%** |
+| VBD-DDIM-8 + CoSolv-CBF ($\alpha=5$) | 8 | 1215.6 | 3.13× | 86 / 55 / 68% |
 
 ---
 
@@ -53,11 +78,12 @@ CoSolv-Flow/
 │   ├── check_env.py                 # Environment & Waymax/PyTorch sanity check
 │   ├── build_flat_splits.py         # Flatten extracted WOMD shards for training
 │   ├── train_cfm.py                 # Train CFM-x1 generator on WOMD splits
-│   ├── eval_step5_formal.py         # 300-scene closed-loop benchmark & ablation runner
+│   ├── eval_waymax_baselines.py     # Shared Waymax metrics & rollout utilities
+│   ├── eval_step4_local_smoke.py    # Shared single-scene closed-loop rollout engine
+│   ├── eval_step5_formal.py         # 300-scene closed-loop benchmark, alpha-sweep & ablation runner
 │   ├── eval_step3_efficiency.py     # Isolated single-process GPU latency & VRAM profiler
-│   ├── eval_waymax_baselines.py     # Native Waymax baseline evaluation helper
 │   ├── merge_step5_jsonl.py         # Merge sharded evaluation JSONL outputs
-│   └── analyze_step5_results.py     # Paired bootstrap CIs, McNemar/Wilcoxon tests & JSD stats
+│   └── analyze_step5_results.py     # Paired bootstrap 95% CIs, McNemar/Wilcoxon tests & JSD stats
 ├── splits/
 │   └── val_300_interactive_ids.json # Exact 300 interactive WOMD validation scenario IDs
 ├── requirements.txt
@@ -87,8 +113,8 @@ python scripts/check_env.py
 ### Data Preparation (Waymo Open Motion Dataset)
 
 1. Download Waymo Open Motion Dataset v1.1 (`tf_example` format) following the official [Waymo Open Dataset](https://waymo.com/open/) terms of use.
-2. Extract preprocessed `.pkl` scene files using `VBD/script/extract_data.py` and flatten splits with `scripts/build_flat_splits.py`.
-3. Update `train_data_path` and `val_data_path` in `configs/cfm_x1_formal.yaml` if your data directory differs from `./data/womd/processed/`.
+2. For training, extract preprocessed `.pkl` scene files using `VBD/script/extract_data.py` and flatten splits with `scripts/build_flat_splits.py`.
+3. For closed-loop evaluation, place the validation `validation_tfexample.tfrecord-*` shards under `./data/womd/tfrecord/validation` (or pass `--tfrecord-dir`).
 
 ---
 
@@ -104,22 +130,44 @@ python -u scripts/train_cfm.py --cfg configs/cfm_x1_formal.yaml --num_gpus 1
 
 ```bash
 python -u scripts/eval_step5_formal.py \
-  --cfm-ckpt /path/to/cfm_x1.ckpt \
-  --vbd-ckpt /path/to/vbd.ckpt \
-  --val-dir ./data/womd/processed/val \
-  --split-json ./splits/val_300_interactive_ids.json \
+  --tfrecord-dir ./data/womd/tfrecord/validation \
+  --id-json ./splits/val_300_interactive_ids.json \
+  --suite main7 \
+  --alpha 5.0 \
   --ego-planners oracle,idm \
+  --cfm-ckpt /path/to/cfm_x1.ckpt \
+  --cfm-cfg ./configs/cfm_x1_formal.yaml \
+  --vbd-ckpt /path/to/vbd.ckpt \
+  --vbd-cfg ./configs/vbd_formal.yaml \
   --out-dir ./runs/eval_formal_300
 ```
 
 ### 3. Statistical Analysis & Runtime Profiling
 
 ```bash
-# Paired bootstrap 95% CIs, McNemar/Wilcoxon tests, and JSD realism metrics
-python scripts/analyze_step5_results.py --in-dir ./runs/eval_formal_300
+# Merge sharded JSONL logs (optional when running across multiple shard workers)
+python scripts/merge_step5_jsonl.py \
+  --inputs ./runs/eval_formal_300/results.jsonl \
+  --out ./runs/eval_formal_300/merged_results.jsonl \
+  --id-json ./splits/val_300_interactive_ids.json
 
-# Isolated GPU latency benchmark
-python scripts/eval_step3_efficiency.py --cfm-ckpt /path/to/cfm_x1.ckpt --vbd-ckpt /path/to/vbd.ckpt
+# Paired bootstrap 95% CIs (5,000 resamples), McNemar/Wilcoxon tests & JSD realism stats
+python scripts/analyze_step5_results.py \
+  --jsonl ./runs/eval_formal_300/merged_results.jsonl \
+  --id-json ./splits/val_300_interactive_ids.json \
+  --n-boot 5000 \
+  --seed 20261225 \
+  --out-json ./runs/eval_formal_300/stats.json \
+  --out-md ./runs/eval_formal_300/summary.md
+
+# Isolated single-process GPU latency benchmark
+python scripts/eval_step3_efficiency.py \
+  --tfrecord ./data/womd/tfrecord/validation/validation_tfexample.tfrecord-00000-of-00150 \
+  --id-json ./splits/val_300_interactive_ids.json \
+  --cfm-ckpt /path/to/cfm_x1.ckpt \
+  --cfm-cfg ./configs/cfm_x1_formal.yaml \
+  --vbd-ckpt /path/to/vbd.ckpt \
+  --vbd-cfg ./configs/vbd_formal.yaml
 ```
 
 ---

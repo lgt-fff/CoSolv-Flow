@@ -330,7 +330,7 @@ def render_markdown(summary: dict[str, Any]) -> str:
 def main():
     ap = argparse.ArgumentParser(description='Analyze Step 5 JSONL results with Paired Bootstrap 95% CI & JSD')
     ap.add_argument('--jsonl', type=Path, required=True)
-    ap.add_argument('--id-json', type=Path, default=Path(__file__).resolve().parents[1] / 'docs/val_300_interactive_ids.json')
+    ap.add_argument('--id-json', type=Path, default=Path(__file__).resolve().parents[1] / 'splits/val_300_interactive_ids.json')
     ap.add_argument('--n-boot', type=int, default=2000)
     ap.add_argument('--seed', type=int, default=20261225)
     ap.add_argument('--out-json', type=Path, default=None)

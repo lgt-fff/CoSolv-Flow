@@ -99,10 +99,10 @@ def save_triptych(out, sid, states):
 def main():
     root=ROOT
     ap=argparse.ArgumentParser()
-    ap.add_argument('--tfrecord',default='/mnt/d/womd_data/waymo_v1.2_tf/validation/validation_tfexample.tfrecord-00000-of-00150')
-    ap.add_argument('--id-json',type=Path,default=root/'docs/val_300_interactive_ids.json')
-    ap.add_argument('--vbd-ckpt',type=Path,default=Path('/mnt/d/womd_data/runs/vbd_smoke/VBD_local_smoke_20261224184819/epoch=09.ckpt'))
-    ap.add_argument('--vbd-cfg',type=Path,default=Path('/mnt/d/womd_data/runs/vbd_smoke/VBD_local_smoke_20261224184819/config.yaml'))
+    ap.add_argument('--tfrecord',default='./data/womd/tfrecord/validation/validation_tfexample.tfrecord-00000-of-00150')
+    ap.add_argument('--id-json',type=Path,default=root/'splits/val_300_interactive_ids.json')
+    ap.add_argument('--vbd-ckpt',type=Path,default=Path('./runs/vbd_formal/last.ckpt'))
+    ap.add_argument('--vbd-cfg',type=Path,default=Path('./configs/vbd_formal.yaml'))
     ap.add_argument('--cfm-ckpt',type=Path,required=True); ap.add_argument('--cfm-cfg',type=Path,required=True)
     ap.add_argument('--device',default='cuda'); ap.add_argument('--replan',type=int,default=10); ap.add_argument('--seed',type=int,default=42)
     ap.add_argument('--out-csv',type=Path,default=root/'docs/step3/efficiency_5scenes.csv')

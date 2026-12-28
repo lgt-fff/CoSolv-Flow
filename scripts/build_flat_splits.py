@@ -61,8 +61,8 @@ def interaction_record(path: Path) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data-root", type=Path, default=Path("/mnt/d/womd_data/waymo_v1.2_vbd"))
-    ap.add_argument("--flat-root", type=Path, default=Path("/mnt/d/womd_data/vbd_flat"))
+    ap.add_argument("--data-root", type=Path, default=Path("./data/womd/vbd_raw"))
+    ap.add_argument("--flat-root", type=Path, default=Path("./data/womd/processed"))
     ap.add_argument("--docs", type=Path, default=Path(__file__).resolve().parents[1] / "docs")
     ap.add_argument("--seed", type=int, default=20261224)
     a = ap.parse_args(); train = scene_files(a.data_root, "train"); val = scene_files(a.data_root, "validation")

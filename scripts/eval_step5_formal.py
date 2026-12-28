@@ -770,8 +770,8 @@ def load_completed_keys(jsonl_path: Path) -> set[tuple[str, str, str, str]]:
 
 def main():
     ap = argparse.ArgumentParser(description='Step 5 multi-shard resumable formal evaluator')
-    ap.add_argument('--tfrecord-dir', type=Path, default=Path('/mnt/d/womd_data/waymo_v1.2_tf/validation'))
-    ap.add_argument('--id-json', type=Path, default=ROOT / 'docs/val_300_interactive_ids.json')
+    ap.add_argument('--tfrecord-dir', type=Path, default=Path('./data/womd/tfrecord/validation'))
+    ap.add_argument('--id-json', type=Path, default=ROOT / 'splits/val_300_interactive_ids.json')
     ap.add_argument('--shards', default='all', help='Comma-separated shard names or "all"')
     ap.add_argument('--num-scenes', type=int, default=300, help='Cap total scenes from id-json (ordered by score)')
     ap.add_argument('--diagnostic', action='store_true', help='Use the 5 fixed diagnostic scenes from validation-00000')
@@ -794,10 +794,10 @@ def main():
     ap.add_argument('--replan', type=int, default=10)
     ap.add_argument('--oracle-candidates', type=int, default=120)
     ap.add_argument('--seed', type=int, default=42)
-    ap.add_argument('--cfm-ckpt', default='/mnt/d/womd_data/runs/cfm_x1_smoke/CFM_x1_local_smoke_20261224214438/epoch=07.ckpt')
-    ap.add_argument('--cfm-cfg', default=str(ROOT / 'configs/cfm_x1_local_smoke.yaml'))
-    ap.add_argument('--vbd-ckpt', default='/mnt/d/womd_data/runs/vbd_smoke/VBD_local_smoke_20261224184819/epoch=09.ckpt')
-    ap.add_argument('--vbd-cfg', default='/mnt/d/womd_data/runs/vbd_smoke/VBD_local_smoke_20261224184819/config.yaml')
+    ap.add_argument('--cfm-ckpt', default='./runs/cfm_x1_formal/last.ckpt')
+    ap.add_argument('--cfm-cfg', default=str(ROOT / 'configs/cfm_x1_formal.yaml'))
+    ap.add_argument('--vbd-ckpt', default='./runs/vbd_formal/last.ckpt')
+    ap.add_argument('--vbd-cfg', default='./configs/vbd_formal.yaml')
     ap.add_argument('--out-dir', type=Path, default=ROOT / 'docs/step5_eval')
     args = ap.parse_args()
 
