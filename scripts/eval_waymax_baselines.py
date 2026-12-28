@@ -313,7 +313,7 @@ def save_visualizations(vis_dir: Path, scenario_id: str, states_by_method: dict)
 
 
 def main():
-    root = Path(__file__).resolve().parents[2]
+    root = Path(__file__).resolve().parents[1]
     ap = argparse.ArgumentParser()
     ap.add_argument("--tfrecord", type=str, default="./data/womd/tfrecord/validation/validation_tfexample.tfrecord-00000-of-00150")
     ap.add_argument("--id-json", type=Path, default=root / "splits/val_300_interactive_ids.json")
@@ -337,7 +337,7 @@ def main():
     ap.add_argument('--methods', nargs='+', choices=METHODS, default=METHODS)
     args = ap.parse_args()
     # Keep partial or diagnostic runs separate from the archived Step 2 results.
-    folder = root / 'code/docs/step2_5'
+    folder = root / 'runs/step2_5'
     tag = ('quick' if args.diagnostic else 'baseline') + f'_{args.control_mode}_{args.env_max_objects}'
     args.out_csv = args.out_csv or folder / f'{tag}.csv'
     args.out_json = args.out_json or folder / f'{tag}.json'
@@ -367,7 +367,7 @@ def main():
     if args.control_mode == 'bg_only_ego_idm':
         ego_idm = jax.jit(agents.IDMRoutePolicy(
             is_controlled_func=lambda st: st.object_metadata.is_sdc & active(st)).select_action)
-    dataset = WaymaxTestDataset(data_dir=None, anchor_path=str(root / 'code/VBD/vbd/data/cluster_64_center_dict.pkl'),
+    dataset = WaymaxTestDataset(data_dir=None, anchor_path=str(root / 'VBD/vbd/data/cluster_64_center_dict.pkl'),
                                 max_object=N_SIM_AGENTS)
     models = {name: load_vbd_model(args.ckpt, args.cfg, args.device, name == 'VBD-Guided', args)
               for name in METHODS[2:] if name in args.methods}

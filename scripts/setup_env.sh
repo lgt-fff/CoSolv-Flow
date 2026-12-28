@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -eo pipefail
 
-ROOT_DIR=$(cd "$(dirname "$0")/../.." && pwd)
-VBD_DIR="$ROOT_DIR/code/VBD"
+ROOT_DIR=$(cd "$(dirname "$0")/.." && pwd)
+VBD_DIR="$ROOT_DIR/VBD"
 ENV_NAME="${VBD_ENV_NAME:-vbd}"
 PYTHON_VERSION="${VBD_PYTHON_VERSION:-3.10}"
 TORCH_INDEX_URL="${VBD_TORCH_INDEX_URL:-https://download.pytorch.org/whl/cu128}"
@@ -66,4 +66,4 @@ export JAX_PLATFORMS="${JAX_PLATFORMS:-cpu}"
 EOF
 
 echo "Environment $ENV_NAME installed. Run: conda activate $ENV_NAME"
-echo "Then run: python $ROOT_DIR/code/scripts/check_env.py"
+echo "Then run: python $ROOT_DIR/scripts/check_env.py"
