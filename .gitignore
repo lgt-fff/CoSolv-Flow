@@ -1,0 +1,31 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Data, checkpoints, and run artifacts
+data/
+runs/
+checkpoints/
+outputs/
+wandb/
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.tfrecord*
+*.npz
+*.jsonl
+
+# Third-party clone (cloned separately into ./VBD)
+VBD/
+
+# Environment & IDE
+.env
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

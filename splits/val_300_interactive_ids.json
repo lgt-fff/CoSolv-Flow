@@ -1,0 +1,2734 @@
+{
+  "seed": 20261224,
+  "total_validation_scenes": 635,
+  "selected_scenes": 300,
+  "ranking_rule": "score = valid_vehicle_count + 10/(0.5 + ego_future_min_distance_m) + ego_history_heading_abs_change_rad; no-neighbor distance contributes 0; lower distance raises priority; history heading variation is a proxy, not a lane-change label.",
+  "statistics_all_validation": {
+    "valid_vehicle_count": {
+      "n": 635,
+      "min": 1,
+      "median": 28,
+      "max": 64
+    },
+    "ego_future_min_distance_m": {
+      "n": 634,
+      "min": 2.255126714706421,
+      "median": 4.135406255722046,
+      "max": 39.960994720458984
+    },
+    "ego_history_heading_abs_change_rad": {
+      "n": 635,
+      "min": 0.0,
+      "median": 0.0025124549865722656,
+      "max": 0.546585202217102
+    },
+    "score": {
+      "n": 635,
+      "min": 1.0108261108398438,
+      "median": 29.571952818564945,
+      "max": 66.60413142968392
+    }
+  },
+  "selected": [
+    {
+      "scenario_id": "ba30146051706462",
+      "file": "scenario_ba30146051706462.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 64,
+      "ego_future_min_distance_m": 3.3422887325286865,
+      "ego_history_heading_abs_change_rad": 0.0015159845352172852,
+      "score": 66.60413142968392
+    },
+    {
+      "scenario_id": "f4204abbf0633d55",
+      "file": "scenario_f4204abbf0633d55.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 64,
+      "ego_future_min_distance_m": 3.383511781692505,
+      "ego_history_heading_abs_change_rad": 0.00048065185546875,
+      "score": 66.57546962115424
+    },
+    {
+      "scenario_id": "321fa86be5ee5983",
+      "file": "scenario_321fa86be5ee5983.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 64,
+      "ego_future_min_distance_m": 3.5297975540161133,
+      "ego_history_heading_abs_change_rad": 0.022429227828979492,
+      "score": 66.50394346420394
+    },
+    {
+      "scenario_id": "18f3910300aee44c",
+      "file": "scenario_18f3910300aee44c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 63,
+      "ego_future_min_distance_m": 3.1510157585144043,
+      "ego_history_heading_abs_change_rad": 0.00048542022705078125,
+      "score": 65.73944922137728
+    },
+    {
+      "scenario_id": "e651b75bbc65239c",
+      "file": "scenario_e651b75bbc65239c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 63,
+      "ego_future_min_distance_m": 3.2222275733947754,
+      "ego_history_heading_abs_change_rad": 0.0001964569091796875,
+      "score": 65.68675975880845
+    },
+    {
+      "scenario_id": "84215c37f16a2fc7",
+      "file": "scenario_84215c37f16a2fc7.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 64,
+      "ego_future_min_distance_m": 5.75007963180542,
+      "ego_history_heading_abs_change_rad": 0.04780721664428711,
+      "score": 65.64778683116184
+    },
+    {
+      "scenario_id": "8a1b15c967dcb984",
+      "file": "scenario_8a1b15c967dcb984.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 63,
+      "ego_future_min_distance_m": 3.3304922580718994,
+      "ego_history_heading_abs_change_rad": 0.005391597747802734,
+      "score": 65.61602211891052
+    },
+    {
+      "scenario_id": "4e2b331f44ccad87",
+      "file": "scenario_4e2b331f44ccad87.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 63,
+      "ego_future_min_distance_m": 3.9694738388061523,
+      "ego_history_heading_abs_change_rad": 0.10806608200073242,
+      "score": 65.3454659104045
+    },
+    {
+      "scenario_id": "2142b9d22c5a2723",
+      "file": "scenario_2142b9d22c5a2723.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 64,
+      "ego_future_min_distance_m": 10.115121841430664,
+      "ego_history_heading_abs_change_rad": 0.020320892333984375,
+      "score": 64.96237319746817
+    },
+    {
+      "scenario_id": "9662e4e1b2dbd06a",
+      "file": "scenario_9662e4e1b2dbd06a.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 63,
+      "ego_future_min_distance_m": 5.407480716705322,
+      "ego_history_heading_abs_change_rad": 0.06922006607055664,
+      "score": 64.76198902792629
+    },
+    {
+      "scenario_id": "7b243a46ff241779",
+      "file": "scenario_7b243a46ff241779.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 63,
+      "ego_future_min_distance_m": 5.415069580078125,
+      "ego_history_heading_abs_change_rad": 0.008719444274902344,
+      "score": 64.69931663246012
+    },
+    {
+      "scenario_id": "fc5d15da167d235",
+      "file": "scenario_fc5d15da167d235.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 63,
+      "ego_future_min_distance_m": 5.52274227142334,
+      "ego_history_heading_abs_change_rad": 0.02545785903930664,
+      "score": 64.68583108262018
+    },
+    {
+      "scenario_id": "9d26fc04f817b9b9",
+      "file": "scenario_9d26fc04f817b9b9.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 63,
+      "ego_future_min_distance_m": 7.1077141761779785,
+      "ego_history_heading_abs_change_rad": 0.26430654525756836,
+      "score": 64.5787618163708
+    },
+    {
+      "scenario_id": "b6a1d2ed293003c7",
+      "file": "scenario_b6a1d2ed293003c7.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 62,
+      "ego_future_min_distance_m": 3.84089732170105,
+      "ego_history_heading_abs_change_rad": 0.0016777515411376953,
+      "score": 64.30534891879219
+    },
+    {
+      "scenario_id": "2a3c41b7006b83ab",
+      "file": "scenario_2a3c41b7006b83ab.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 62,
+      "ego_future_min_distance_m": 4.087884902954102,
+      "ego_history_heading_abs_change_rad": 0.0031499862670898438,
+      "score": 64.18280362002784
+    },
+    {
+      "scenario_id": "199f29b6c8df1a17",
+      "file": "scenario_199f29b6c8df1a17.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 62,
+      "ego_future_min_distance_m": 5.651289463043213,
+      "ego_history_heading_abs_change_rad": 0.5372496843338013,
+      "score": 64.16292509110497
+    },
+    {
+      "scenario_id": "df18ba6e8fd79af6",
+      "file": "scenario_df18ba6e8fd79af6.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 63,
+      "ego_future_min_distance_m": 8.290851593017578,
+      "ego_history_heading_abs_change_rad": 0.0019130706787109375,
+      "score": 64.1394592906539
+    },
+    {
+      "scenario_id": "e3e3c6fe1414d209",
+      "file": "scenario_e3e3c6fe1414d209.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 61,
+      "ego_future_min_distance_m": 2.9087393283843994,
+      "ego_history_heading_abs_change_rad": 1.430511474609375e-06,
+      "score": 63.93363731071226
+    },
+    {
+      "scenario_id": "a678f3018616c48f",
+      "file": "scenario_a678f3018616c48f.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 61,
+      "ego_future_min_distance_m": 3.2149150371551514,
+      "ego_history_heading_abs_change_rad": 2.86102294921875e-06,
+      "score": 63.69185446462191
+    },
+    {
+      "scenario_id": "bd99c57efa526418",
+      "file": "scenario_bd99c57efa526418.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 61,
+      "ego_future_min_distance_m": 3.569854974746704,
+      "ego_history_heading_abs_change_rad": 0.0004181861877441406,
+      "score": 63.45750819604058
+    },
+    {
+      "scenario_id": "ddd9d03a3a6b8c98",
+      "file": "scenario_ddd9d03a3a6b8c98.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 61,
+      "ego_future_min_distance_m": 3.834271192550659,
+      "ego_history_heading_abs_change_rad": 0.0014840364456176758,
+      "score": 63.30867700055619
+    },
+    {
+      "scenario_id": "b65bfbd4cdb7f0e1",
+      "file": "scenario_b65bfbd4cdb7f0e1.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 62,
+      "ego_future_min_distance_m": 9.049617767333984,
+      "ego_history_heading_abs_change_rad": 0.003539562225341797,
+      "score": 63.05070189307869
+    },
+    {
+      "scenario_id": "9241bd50dae7d764",
+      "file": "scenario_9241bd50dae7d764.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 60,
+      "ego_future_min_distance_m": 3.3030877113342285,
+      "ego_history_heading_abs_change_rad": 0.006487607955932617,
+      "score": 62.635929987156736
+    },
+    {
+      "scenario_id": "d07de99ef0e21278",
+      "file": "scenario_d07de99ef0e21278.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 60,
+      "ego_future_min_distance_m": 4.091336250305176,
+      "ego_history_heading_abs_change_rad": 0.017732620239257812,
+      "score": 62.19574778942564
+    },
+    {
+      "scenario_id": "261fa89dfa2234de",
+      "file": "scenario_261fa89dfa2234de.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 60,
+      "ego_future_min_distance_m": 4.51408052444458,
+      "ego_history_heading_abs_change_rad": 0.0143890380859375,
+      "score": 62.008772644661086
+    },
+    {
+      "scenario_id": "dca522a24f56a441",
+      "file": "scenario_dca522a24f56a441.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 61,
+      "ego_future_min_distance_m": 14.352042198181152,
+      "ego_history_heading_abs_change_rad": 0.2929673194885254,
+      "score": 61.96627539837512
+    },
+    {
+      "scenario_id": "c7c0bb457cc6d79",
+      "file": "scenario_c7c0bb457cc6d79.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 59,
+      "ego_future_min_distance_m": 3.3293914794921875,
+      "ego_history_heading_abs_change_rad": 0.0015239715576171875,
+      "score": 61.61290493209762
+    },
+    {
+      "scenario_id": "c6f34c6ada5222da",
+      "file": "scenario_c6f34c6ada5222da.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 59,
+      "ego_future_min_distance_m": 3.4375176429748535,
+      "ego_history_heading_abs_change_rad": 0.0007729530334472656,
+      "score": 61.54044411307042
+    },
+    {
+      "scenario_id": "7814d53cb4bc728c",
+      "file": "scenario_7814d53cb4bc728c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 59,
+      "ego_future_min_distance_m": 3.788581132888794,
+      "ego_history_heading_abs_change_rad": 0.0002372264862060547,
+      "score": 61.33201076419796
+    },
+    {
+      "scenario_id": "586a8596f93de023",
+      "file": "scenario_586a8596f93de023.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 60,
+      "ego_future_min_distance_m": 7.420155048370361,
+      "ego_history_heading_abs_change_rad": 0.0003848075866699219,
+      "score": 61.262986352496775
+    },
+    {
+      "scenario_id": "446efa902935b901",
+      "file": "scenario_446efa902935b901.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 59,
+      "ego_future_min_distance_m": 3.9495482444763184,
+      "ego_history_heading_abs_change_rad": 1.6927719116210938e-05,
+      "score": 61.24743609266783
+    },
+    {
+      "scenario_id": "56efe4c0169ff2b3",
+      "file": "scenario_56efe4c0169ff2b3.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 59,
+      "ego_future_min_distance_m": 4.33145809173584,
+      "ego_history_heading_abs_change_rad": 0.006248950958251953,
+      "score": 61.07601749911246
+    },
+    {
+      "scenario_id": "dd8c33509fcd92a3",
+      "file": "scenario_dd8c33509fcd92a3.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 59,
+      "ego_future_min_distance_m": 4.791353225708008,
+      "ego_history_heading_abs_change_rad": 0.07480752468109131,
+      "score": 60.964683247098385
+    },
+    {
+      "scenario_id": "b6c121ee6748be2e",
+      "file": "scenario_b6c121ee6748be2e.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 3.0633349418640137,
+      "ego_history_heading_abs_change_rad": 0.000911712646484375,
+      "score": 60.80727153094886
+    },
+    {
+      "scenario_id": "d8a27963a2f09db5",
+      "file": "scenario_d8a27963a2f09db5.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 59,
+      "ego_future_min_distance_m": 5.5518646240234375,
+      "ego_history_heading_abs_change_rad": 0.0690317153930664,
+      "score": 60.721415009015345
+    },
+    {
+      "scenario_id": "37a552bf7e164c9f",
+      "file": "scenario_37a552bf7e164c9f.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 3.582594871520996,
+      "ego_history_heading_abs_change_rad": 0.07098698616027832,
+      "score": 60.52040955065648
+    },
+    {
+      "scenario_id": "ea5b298450dedffa",
+      "file": "scenario_ea5b298450dedffa.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 3.556549072265625,
+      "ego_history_heading_abs_change_rad": 0.0010502338409423828,
+      "score": 60.466199754247185
+    },
+    {
+      "scenario_id": "e2eea86beb969117",
+      "file": "scenario_e2eea86beb969117.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 59,
+      "ego_future_min_distance_m": 6.805676460266113,
+      "ego_history_heading_abs_change_rad": 0.0005259513854980469,
+      "score": 60.36932459096223
+    },
+    {
+      "scenario_id": "8d12711370228a3c",
+      "file": "scenario_8d12711370228a3c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 59,
+      "ego_future_min_distance_m": 8.197896957397461,
+      "ego_history_heading_abs_change_rad": 0.006611824035644531,
+      "score": 60.156315028037746
+    },
+    {
+      "scenario_id": "f5beaa110c9cccb7",
+      "file": "scenario_f5beaa110c9cccb7.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 4.139532089233398,
+      "ego_history_heading_abs_change_rad": 0.0005879402160644531,
+      "score": 60.15597770962971
+    },
+    {
+      "scenario_id": "2c91f99453bb456a",
+      "file": "scenario_2c91f99453bb456a.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 4.689545631408691,
+      "ego_history_heading_abs_change_rad": 0.0526578426361084,
+      "score": 59.97960881489021
+    },
+    {
+      "scenario_id": "1aaee6c98359c869",
+      "file": "scenario_1aaee6c98359c869.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 4.655987739562988,
+      "ego_history_heading_abs_change_rad": 0.0070950984954833984,
+      "score": 59.94658768558367
+    },
+    {
+      "scenario_id": "7581611d4bc4ef33",
+      "file": "scenario_7581611d4bc4ef33.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 57,
+      "ego_future_min_distance_m": 3.4289214611053467,
+      "ego_history_heading_abs_change_rad": 0.0005756616592407227,
+      "score": 59.545803429380165
+    },
+    {
+      "scenario_id": "5611e6bb1949d77d",
+      "file": "scenario_5611e6bb1949d77d.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 8.148130416870117,
+      "ego_history_heading_abs_change_rad": 0.04057931900024414,
+      "score": 59.19689860628721
+    },
+    {
+      "scenario_id": "191c82522df7b8e5",
+      "file": "scenario_191c82522df7b8e5.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 57,
+      "ego_future_min_distance_m": 4.106525421142578,
+      "ego_history_heading_abs_change_rad": 0.0033545494079589844,
+      "score": 59.17418811392125
+    },
+    {
+      "scenario_id": "4ea95596ff461803",
+      "file": "scenario_4ea95596ff461803.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 57,
+      "ego_future_min_distance_m": 4.313901424407959,
+      "ego_history_heading_abs_change_rad": 0.00019168853759765625,
+      "score": 59.07750884116913
+    },
+    {
+      "scenario_id": "440fa9de7d34a8ec",
+      "file": "scenario_440fa9de7d34a8ec.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 8.99382495880127,
+      "ego_history_heading_abs_change_rad": 0.004086017608642578,
+      "score": 59.05740225667933
+    },
+    {
+      "scenario_id": "4a1e38cc1e1cdfcc",
+      "file": "scenario_4a1e38cc1e1cdfcc.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 9.102375984191895,
+      "ego_history_heading_abs_change_rad": 0.0026845932006835938,
+      "score": 59.044093512874596
+    },
+    {
+      "scenario_id": "2441f1ec0b5f596c",
+      "file": "scenario_2441f1ec0b5f596c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 10.24375057220459,
+      "ego_history_heading_abs_change_rad": 0.021764278411865234,
+      "score": 58.95253793448233
+    },
+    {
+      "scenario_id": "7851fede3ef0dbd0",
+      "file": "scenario_7851fede3ef0dbd0.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 58,
+      "ego_future_min_distance_m": 11.859848022460938,
+      "ego_history_heading_abs_change_rad": 0.019548892974853516,
+      "score": 58.82862032992355
+    },
+    {
+      "scenario_id": "6c5bbabaa2b725c3",
+      "file": "scenario_6c5bbabaa2b725c3.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 56,
+      "ego_future_min_distance_m": 3.396165132522583,
+      "ego_history_heading_abs_change_rad": 0.002190828323364258,
+      "score": 58.56881715443225
+    },
+    {
+      "scenario_id": "51e3948773ce43b0",
+      "file": "scenario_51e3948773ce43b0.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 57,
+      "ego_future_min_distance_m": 6.055746078491211,
+      "ego_history_heading_abs_change_rad": 0.0003848075866699219,
+      "score": 58.525764204572326
+    },
+    {
+      "scenario_id": "7a8e5e15784c350",
+      "file": "scenario_7a8e5e15784c350.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 56,
+      "ego_future_min_distance_m": 3.553485870361328,
+      "ego_history_heading_abs_change_rad": 1.9073486328125e-06,
+      "score": 58.467014330685046
+    },
+    {
+      "scenario_id": "c816f284242f4c7",
+      "file": "scenario_c816f284242f4c7.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 57,
+      "ego_future_min_distance_m": 7.210204601287842,
+      "ego_history_heading_abs_change_rad": 0.0003876686096191406,
+      "score": 58.2973701116345
+    },
+    {
+      "scenario_id": "8a7889b46622a9",
+      "file": "scenario_8a7889b46622a9.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 57,
+      "ego_future_min_distance_m": 7.572254657745361,
+      "ego_history_heading_abs_change_rad": 0.00020265579223632812,
+      "score": 58.23901392030121
+    },
+    {
+      "scenario_id": "3b2e9f3e2b5b5b1b",
+      "file": "scenario_3b2e9f3e2b5b5b1b.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 56,
+      "ego_future_min_distance_m": 8.59396743774414,
+      "ego_history_heading_abs_change_rad": 0.546585202217102,
+      "score": 57.64621526670308
+    },
+    {
+      "scenario_id": "a9bc0740962689a3",
+      "file": "scenario_a9bc0740962689a3.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 56,
+      "ego_future_min_distance_m": 5.853215217590332,
+      "ego_history_heading_abs_change_rad": 0.0027812719345092773,
+      "score": 57.57678744951727
+    },
+    {
+      "scenario_id": "f14e2aa4e2fc2e3a",
+      "file": "scenario_f14e2aa4e2fc2e3a.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 55,
+      "ego_future_min_distance_m": 3.4634246826171875,
+      "ego_history_heading_abs_change_rad": 0.003159046173095703,
+      "score": 57.52622957249294
+    },
+    {
+      "scenario_id": "e8bb707a61202b9d",
+      "file": "scenario_e8bb707a61202b9d.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 55,
+      "ego_future_min_distance_m": 3.570673942565918,
+      "ego_history_heading_abs_change_rad": 0.0002875328063964844,
+      "score": 57.45688320740287
+    },
+    {
+      "scenario_id": "ae87546bdc4d1872",
+      "file": "scenario_ae87546bdc4d1872.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 55,
+      "ego_future_min_distance_m": 3.9392402172088623,
+      "ego_history_heading_abs_change_rad": 0.19536972045898438,
+      "score": 57.448007449148385
+    },
+    {
+      "scenario_id": "23492bd9d8ea0804",
+      "file": "scenario_23492bd9d8ea0804.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 54,
+      "ego_future_min_distance_m": 2.6438398361206055,
+      "ego_history_heading_abs_change_rad": 0.23101788759231567,
+      "score": 57.4118415049747
+    },
+    {
+      "scenario_id": "4cec1827d65a5575",
+      "file": "scenario_4cec1827d65a5575.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 56,
+      "ego_future_min_distance_m": 12.40768051147461,
+      "ego_history_heading_abs_change_rad": 0.0034050941467285156,
+      "score": 56.77813762576697
+    },
+    {
+      "scenario_id": "8337dbb81c963f7b",
+      "file": "scenario_8337dbb81c963f7b.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 55,
+      "ego_future_min_distance_m": 5.94337797164917,
+      "ego_history_heading_abs_change_rad": 0.0014324188232421875,
+      "score": 56.55341338967424
+    },
+    {
+      "scenario_id": "2ad78de89b74cb7b",
+      "file": "scenario_2ad78de89b74cb7b.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 54,
+      "ego_future_min_distance_m": 3.8206121921539307,
+      "ego_history_heading_abs_change_rad": 0.049341440200805664,
+      "score": 56.36382826643335
+    },
+    {
+      "scenario_id": "62cb8b89e6226503",
+      "file": "scenario_62cb8b89e6226503.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 54,
+      "ego_future_min_distance_m": 3.880150556564331,
+      "ego_history_heading_abs_change_rad": 0.01114034652709961,
+      "score": 56.294166893414506
+    },
+    {
+      "scenario_id": "8fed56ddc35e702c",
+      "file": "scenario_8fed56ddc35e702c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 55,
+      "ego_future_min_distance_m": 9.87704086303711,
+      "ego_history_heading_abs_change_rad": 1.9073486328125e-06,
+      "score": 55.96366776662263
+    },
+    {
+      "scenario_id": "c74287d8d5c2db57",
+      "file": "scenario_c74287d8d5c2db57.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 53,
+      "ego_future_min_distance_m": 3.188627004623413,
+      "ego_history_heading_abs_change_rad": 0.0004811286926269531,
+      "score": 55.711516966001675
+    },
+    {
+      "scenario_id": "ea727717276fe62d",
+      "file": "scenario_ea727717276fe62d.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 53,
+      "ego_future_min_distance_m": 3.66589617729187,
+      "ego_history_heading_abs_change_rad": 9.584426879882812e-05,
+      "score": 55.40053972823057
+    },
+    {
+      "scenario_id": "78a415dcc9af404e",
+      "file": "scenario_78a415dcc9af404e.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 54,
+      "ego_future_min_distance_m": 7.206770896911621,
+      "ego_history_heading_abs_change_rad": 0.026782989501953125,
+      "score": 55.32434329507784
+    },
+    {
+      "scenario_id": "a95edd6dce9d97bd",
+      "file": "scenario_a95edd6dce9d97bd.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 54,
+      "ego_future_min_distance_m": 7.124388694763184,
+      "ego_history_heading_abs_change_rad": 0.0003032684326171875,
+      "score": 55.311883829228066
+    },
+    {
+      "scenario_id": "613fb27285e6f860",
+      "file": "scenario_613fb27285e6f860.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 52,
+      "ego_future_min_distance_m": 3.345585584640503,
+      "ego_history_heading_abs_change_rad": 0.36331605911254883,
+      "score": 54.96370026066057
+    },
+    {
+      "scenario_id": "936d8979de10eec4",
+      "file": "scenario_936d8979de10eec4.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 52,
+      "ego_future_min_distance_m": 2.9927115440368652,
+      "ego_history_heading_abs_change_rad": 0.041988372802734375,
+      "score": 54.90509340564551
+    },
+    {
+      "scenario_id": "7094f398ed6cc153",
+      "file": "scenario_7094f398ed6cc153.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 54,
+      "ego_future_min_distance_m": 12.345221519470215,
+      "ego_history_heading_abs_change_rad": 0.029044270515441895,
+      "score": 54.80754388493178
+    },
+    {
+      "scenario_id": "3db0f9f413416bcf",
+      "file": "scenario_3db0f9f413416bcf.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 52,
+      "ego_future_min_distance_m": 3.304041624069214,
+      "ego_history_heading_abs_change_rad": 8.106231689453125e-06,
+      "score": 54.62879111868015
+    },
+    {
+      "scenario_id": "9321d4555ed7173c",
+      "file": "scenario_9321d4555ed7173c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 52,
+      "ego_future_min_distance_m": 3.5108416080474854,
+      "ego_history_heading_abs_change_rad": 0.010833740234375,
+      "score": 54.504076051258494
+    },
+    {
+      "scenario_id": "9b103fa438c02a36",
+      "file": "scenario_9b103fa438c02a36.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 52,
+      "ego_future_min_distance_m": 3.5449628829956055,
+      "ego_history_heading_abs_change_rad": 0.00010395050048828125,
+      "score": 54.47231452183563
+    },
+    {
+      "scenario_id": "a6f46e724049dde5",
+      "file": "scenario_a6f46e724049dde5.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 53,
+      "ego_future_min_distance_m": 6.63770866394043,
+      "ego_history_heading_abs_change_rad": 0.009299039840698242,
+      "score": 54.41030886958057
+    },
+    {
+      "scenario_id": "9cb0cd5b19695e36",
+      "file": "scenario_9cb0cd5b19695e36.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 52,
+      "ego_future_min_distance_m": 3.930671453475952,
+      "ego_history_heading_abs_change_rad": 0.00019311904907226562,
+      "score": 54.25718737037294
+    },
+    {
+      "scenario_id": "5640a3041eed73",
+      "file": "scenario_5640a3041eed73.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 53,
+      "ego_future_min_distance_m": 11.521892547607422,
+      "ego_history_heading_abs_change_rad": 0.01074981689453125,
+      "score": 53.84256560300303
+    },
+    {
+      "scenario_id": "70eb44216fdbda22",
+      "file": "scenario_70eb44216fdbda22.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 51,
+      "ego_future_min_distance_m": 3.196751832962036,
+      "ego_history_heading_abs_change_rad": 0.013663291931152344,
+      "score": 53.71874073609041
+    },
+    {
+      "scenario_id": "33bbce738d25e049",
+      "file": "scenario_33bbce738d25e049.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 51,
+      "ego_future_min_distance_m": 3.319512367248535,
+      "ego_history_heading_abs_change_rad": 0.023603320121765137,
+      "score": 53.641738578891385
+    },
+    {
+      "scenario_id": "ff3e8b13df82a56b",
+      "file": "scenario_ff3e8b13df82a56b.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 52,
+      "ego_future_min_distance_m": 6.6191816329956055,
+      "ego_history_heading_abs_change_rad": 0.0024869441986083984,
+      "score": 53.40714277621904
+    },
+    {
+      "scenario_id": "b76089e6db201a6c",
+      "file": "scenario_b76089e6db201a6c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 51,
+      "ego_future_min_distance_m": 3.926182508468628,
+      "ego_history_heading_abs_change_rad": 0.0,
+      "score": 53.259283249361495
+    },
+    {
+      "scenario_id": "cac4d59ea86bf281",
+      "file": "scenario_cac4d59ea86bf281.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 50,
+      "ego_future_min_distance_m": 3.0427193641662598,
+      "ego_history_heading_abs_change_rad": 0.0015060901641845703,
+      "score": 52.82419650734697
+    },
+    {
+      "scenario_id": "b863c0d3c53e3392",
+      "file": "scenario_b863c0d3c53e3392.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 51,
+      "ego_future_min_distance_m": 5.337428569793701,
+      "ego_history_heading_abs_change_rad": 0.020894527435302734,
+      "score": 52.73397758797088
+    },
+    {
+      "scenario_id": "c8b316e72709c197",
+      "file": "scenario_c8b316e72709c197.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 50,
+      "ego_future_min_distance_m": 3.415294885635376,
+      "ego_history_heading_abs_change_rad": 3.5762786865234375e-07,
+      "score": 52.554086395103226
+    },
+    {
+      "scenario_id": "878eade454ca966c",
+      "file": "scenario_878eade454ca966c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 50,
+      "ego_future_min_distance_m": 3.489870071411133,
+      "ego_history_heading_abs_change_rad": 0.0035467147827148438,
+      "score": 52.50989399452338
+    },
+    {
+      "scenario_id": "ccceaf6b62c82e86",
+      "file": "scenario_ccceaf6b62c82e86.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 50,
+      "ego_future_min_distance_m": 3.5728366374969482,
+      "ego_history_heading_abs_change_rad": 0.0016598701477050781,
+      "score": 52.45695108117593
+    },
+    {
+      "scenario_id": "a797a96a805fee10",
+      "file": "scenario_a797a96a805fee10.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 51,
+      "ego_future_min_distance_m": 6.649602890014648,
+      "ego_history_heading_abs_change_rad": 0.0027806758880615234,
+      "score": 52.40145975692714
+    },
+    {
+      "scenario_id": "f5f990fc14f6f70f",
+      "file": "scenario_f5f990fc14f6f70f.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 50,
+      "ego_future_min_distance_m": 3.7489495277404785,
+      "ego_history_heading_abs_change_rad": 0.0006718635559082031,
+      "score": 52.35419476014768
+    },
+    {
+      "scenario_id": "1ae4b65c0c3633fd",
+      "file": "scenario_1ae4b65c0c3633fd.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 49,
+      "ego_future_min_distance_m": 2.85040020942688,
+      "ego_history_heading_abs_change_rad": 0.0,
+      "score": 51.984718056029074
+    },
+    {
+      "scenario_id": "801a44f5787946ec",
+      "file": "scenario_801a44f5787946ec.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 49,
+      "ego_future_min_distance_m": 3.0018022060394287,
+      "ego_history_heading_abs_change_rad": 0.002310514450073242,
+      "score": 51.857982940138015
+    },
+    {
+      "scenario_id": "d5022245490af9b",
+      "file": "scenario_d5022245490af9b.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 50,
+      "ego_future_min_distance_m": 5.600349426269531,
+      "ego_history_heading_abs_change_rad": 0.0016283988952636719,
+      "score": 51.640878760020094
+    },
+    {
+      "scenario_id": "24f49865f4860982",
+      "file": "scenario_24f49865f4860982.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 50,
+      "ego_future_min_distance_m": 5.718721866607666,
+      "ego_history_heading_abs_change_rad": 0.0001938343048095703,
+      "score": 51.60824131005645
+    },
+    {
+      "scenario_id": "1d158d209c210cb6",
+      "file": "scenario_1d158d209c210cb6.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 49,
+      "ego_future_min_distance_m": 3.3678135871887207,
+      "ego_history_heading_abs_change_rad": 0.0022068023681640625,
+      "score": 51.587646812487264
+    },
+    {
+      "scenario_id": "c256dd2c9e476bd0",
+      "file": "scenario_c256dd2c9e476bd0.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 49,
+      "ego_future_min_distance_m": 3.447387218475342,
+      "ego_history_heading_abs_change_rad": 0.0018930435180664062,
+      "score": 51.53521431314067
+    },
+    {
+      "scenario_id": "3b78d582199838ea",
+      "file": "scenario_3b78d582199838ea.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 51,
+      "ego_future_min_distance_m": 24.076181411743164,
+      "ego_history_heading_abs_change_rad": 0.0018849372863769531,
+      "score": 51.408782975368965
+    },
+    {
+      "scenario_id": "ad45ccd497ae73dd",
+      "file": "scenario_ad45ccd497ae73dd.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 50,
+      "ego_future_min_distance_m": 9.085874557495117,
+      "ego_history_heading_abs_change_rad": 0.01613903045654297,
+      "score": 51.05934066427942
+    },
+    {
+      "scenario_id": "fbf09ee57194605c",
+      "file": "scenario_fbf09ee57194605c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 48,
+      "ego_future_min_distance_m": 2.8837642669677734,
+      "ego_history_heading_abs_change_rad": 0.006815433502197266,
+      "score": 50.96210404436075
+    },
+    {
+      "scenario_id": "8df2d81f08d7b972",
+      "file": "scenario_8df2d81f08d7b972.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 50,
+      "ego_future_min_distance_m": 10.499237060546875,
+      "ego_history_heading_abs_change_rad": 0.019677162170410156,
+      "score": 50.928831128482216
+    },
+    {
+      "scenario_id": "48c0b628540cc510",
+      "file": "scenario_48c0b628540cc510.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 48,
+      "ego_future_min_distance_m": 3.0678694248199463,
+      "ego_history_heading_abs_change_rad": 0.0012378692626953125,
+      "score": 50.80403102375283
+    },
+    {
+      "scenario_id": "ee396b0cf642eee3",
+      "file": "scenario_ee396b0cf642eee3.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 49,
+      "ego_future_min_distance_m": 6.566189765930176,
+      "ego_history_heading_abs_change_rad": 0.2883734703063965,
+      "score": 50.703563315364796
+    },
+    {
+      "scenario_id": "d0d36542baef4c6e",
+      "file": "scenario_d0d36542baef4c6e.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 49,
+      "ego_future_min_distance_m": 7.211843967437744,
+      "ego_history_heading_abs_change_rad": 0.028292179107666016,
+      "score": 50.32499891257163
+    },
+    {
+      "scenario_id": "b9217d6a00f31150",
+      "file": "scenario_b9217d6a00f31150.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 48,
+      "ego_future_min_distance_m": 3.8278706073760986,
+      "ego_history_heading_abs_change_rad": 2.86102294921875e-06,
+      "score": 50.310607984696645
+    },
+    {
+      "scenario_id": "28169b0fc1362aa3",
+      "file": "scenario_28169b0fc1362aa3.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 48,
+      "ego_future_min_distance_m": 3.887852668762207,
+      "ego_history_heading_abs_change_rad": 5.7220458984375e-06,
+      "score": 50.27902481290816
+    },
+    {
+      "scenario_id": "e11228be98fe0be1",
+      "file": "scenario_e11228be98fe0be1.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 49,
+      "ego_future_min_distance_m": 7.545701503753662,
+      "ego_history_heading_abs_change_rad": 0.005652904510498047,
+      "score": 50.24855260633694
+    },
+    {
+      "scenario_id": "7b66a4e43c4f2d7c",
+      "file": "scenario_7b66a4e43c4f2d7c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 49,
+      "ego_future_min_distance_m": 9.465819358825684,
+      "ego_history_heading_abs_change_rad": 0.0010542869567871094,
+      "score": 50.00448407430729
+    },
+    {
+      "scenario_id": "f5727c186f0fba57",
+      "file": "scenario_f5727c186f0fba57.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 49,
+      "ego_future_min_distance_m": 12.34237003326416,
+      "ego_history_heading_abs_change_rad": 0.06363022327423096,
+      "score": 49.842302693705946
+    },
+    {
+      "scenario_id": "8375b376c71d8db",
+      "file": "scenario_8375b376c71d8db.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 3.257380962371826,
+      "ego_history_heading_abs_change_rad": 0.003153562545776367,
+      "score": 49.6645818553233
+    },
+    {
+      "scenario_id": "ca8eec39d6a84cf",
+      "file": "scenario_ca8eec39d6a84cf.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 3.4648447036743164,
+      "ego_history_heading_abs_change_rad": 7.605552673339844e-05,
+      "score": 49.52224293654802
+    },
+    {
+      "scenario_id": "6afa929e1ed6df2e",
+      "file": "scenario_6afa929e1ed6df2e.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 3.575181007385254,
+      "ego_history_heading_abs_change_rad": 0.0018436908721923828,
+      "score": 49.455722422118114
+    },
+    {
+      "scenario_id": "6581a5a20383ecff",
+      "file": "scenario_6581a5a20383ecff.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 3.9639415740966797,
+      "ego_history_heading_abs_change_rad": 0.006138324737548828,
+      "score": 49.246311013830955
+    },
+    {
+      "scenario_id": "93d383d4165bd6e1",
+      "file": "scenario_93d383d4165bd6e1.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 4.107429504394531,
+      "ego_history_heading_abs_change_rad": 0.011041998863220215,
+      "score": 49.18144959608464
+    },
+    {
+      "scenario_id": "5a431fb70e79be5c",
+      "file": "scenario_5a431fb70e79be5c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 4.821282386779785,
+      "ego_history_heading_abs_change_rad": 0.026070356369018555,
+      "score": 48.90531661190397
+    },
+    {
+      "scenario_id": "9552300058e3d3d4",
+      "file": "scenario_9552300058e3d3d4.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 3.096174716949463,
+      "ego_history_heading_abs_change_rad": 0.0003610849380493164,
+      "score": 48.78109360965885
+    },
+    {
+      "scenario_id": "2cab938d383cacb6",
+      "file": "scenario_2cab938d383cacb6.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 5.363322734832764,
+      "ego_history_heading_abs_change_rad": 0.000408172607421875,
+      "score": 48.70592575235655
+    },
+    {
+      "scenario_id": "a7bce0e969840624",
+      "file": "scenario_a7bce0e969840624.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 6.432041645050049,
+      "ego_history_heading_abs_change_rad": 0.004027843475341797,
+      "score": 48.44660428949838
+    },
+    {
+      "scenario_id": "19b8048680a05ef7",
+      "file": "scenario_19b8048680a05ef7.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 3.5962679386138916,
+      "ego_history_heading_abs_change_rad": 0.003022432327270508,
+      "score": 48.444268988914544
+    },
+    {
+      "scenario_id": "36d7a0f110f6058f",
+      "file": "scenario_36d7a0f110f6058f.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 3.5990514755249023,
+      "ego_history_heading_abs_change_rad": 0.0011518001556396484,
+      "score": 48.44074058300191
+    },
+    {
+      "scenario_id": "b3bc3a4ab2b52833",
+      "file": "scenario_b3bc3a4ab2b52833.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 3.690993309020996,
+      "ego_history_heading_abs_change_rad": 0.0004801750183105469,
+      "score": 48.38654936259618
+    },
+    {
+      "scenario_id": "707623ab663408be",
+      "file": "scenario_707623ab663408be.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 3.8377091884613037,
+      "ego_history_heading_abs_change_rad": 0.00037789344787597656,
+      "score": 48.30574221491989
+    },
+    {
+      "scenario_id": "45cf51672df682fe",
+      "file": "scenario_45cf51672df682fe.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 3.981839418411255,
+      "ego_history_heading_abs_change_rad": 0.006468296051025391,
+      "score": 48.23769504614839
+    },
+    {
+      "scenario_id": "b92e6d222d613530",
+      "file": "scenario_b92e6d222d613530.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 4.055389404296875,
+      "ego_history_heading_abs_change_rad": 0.03749847412109375,
+      "score": 48.23270048924795
+    },
+    {
+      "scenario_id": "2d9bb96fe0ce13bb",
+      "file": "scenario_2d9bb96fe0ce13bb.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 7.967503070831299,
+      "ego_history_heading_abs_change_rad": 0.0069501399993896484,
+      "score": 48.187935835115084
+    },
+    {
+      "scenario_id": "13e01dc4538d6ae3",
+      "file": "scenario_13e01dc4538d6ae3.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 4.2723774909973145,
+      "ego_history_heading_abs_change_rad": 0.000194549560546875,
+      "score": 48.09558621102575
+    },
+    {
+      "scenario_id": "574c29d7cbfbcc07",
+      "file": "scenario_574c29d7cbfbcc07.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 47,
+      "ego_future_min_distance_m": 9.110130310058594,
+      "ego_history_heading_abs_change_rad": 0.04801225662231445,
+      "score": 48.088580873005526
+    },
+    {
+      "scenario_id": "9341bad47c6a2ed4",
+      "file": "scenario_9341bad47c6a2ed4.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 45,
+      "ego_future_min_distance_m": 3.3223023414611816,
+      "ego_history_heading_abs_change_rad": 0.3778724670410156,
+      "score": 47.99409669701054
+    },
+    {
+      "scenario_id": "67007af62269974b",
+      "file": "scenario_67007af62269974b.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 4.5505475997924805,
+      "ego_history_heading_abs_change_rad": 0.0003933906555175781,
+      "score": 47.98037670977341
+    },
+    {
+      "scenario_id": "e8d9975c57f4956a",
+      "file": "scenario_e8d9975c57f4956a.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 4.6753435134887695,
+      "ego_history_heading_abs_change_rad": 0.008764505386352539,
+      "score": 47.941003394251695
+    },
+    {
+      "scenario_id": "98d1b6aac194490e",
+      "file": "scenario_98d1b6aac194490e.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 4.979011058807373,
+      "ego_history_heading_abs_change_rad": 9.691715240478516e-05,
+      "score": 47.825243808200426
+    },
+    {
+      "scenario_id": "458d6dc5924bbb54",
+      "file": "scenario_458d6dc5924bbb54.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 45,
+      "ego_future_min_distance_m": 3.2067553997039795,
+      "ego_history_heading_abs_change_rad": 0.001149892807006836,
+      "score": 47.69892703796166
+    },
+    {
+      "scenario_id": "7b3f0ffbb83d8ac6",
+      "file": "scenario_7b3f0ffbb83d8ac6.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 5.552908897399902,
+      "ego_history_heading_abs_change_rad": 1.6689300537109375e-06,
+      "score": 47.65209988641613
+    },
+    {
+      "scenario_id": "539ec3296107e0cb",
+      "file": "scenario_539ec3296107e0cb.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 5.819072723388672,
+      "ego_history_heading_abs_change_rad": 0.000385284423828125,
+      "score": 47.582895952957074
+    },
+    {
+      "scenario_id": "8009335a54a9dc3a",
+      "file": "scenario_8009335a54a9dc3a.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 46,
+      "ego_future_min_distance_m": 9.216976165771484,
+      "ego_history_heading_abs_change_rad": 0.0017910003662109375,
+      "score": 47.03091773994035
+    },
+    {
+      "scenario_id": "6d9fd9547f800d99",
+      "file": "scenario_6d9fd9547f800d99.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 3.101191282272339,
+      "ego_history_heading_abs_change_rad": 8.606910705566406e-05,
+      "score": 46.77694495167384
+    },
+    {
+      "scenario_id": "22d29f15405f4375",
+      "file": "scenario_22d29f15405f4375.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 3.398881196975708,
+      "ego_history_heading_abs_change_rad": 0.006531715393066406,
+      "score": 46.571370061264396
+    },
+    {
+      "scenario_id": "8edd0614a58d2f00",
+      "file": "scenario_8edd0614a58d2f00.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 3.398287057876587,
+      "ego_history_heading_abs_change_rad": 0.005962848663330078,
+      "score": 46.57119210231584
+    },
+    {
+      "scenario_id": "7d288f5b3cd01a",
+      "file": "scenario_7d288f5b3cd01a.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 3.5879578590393066,
+      "ego_history_heading_abs_change_rad": 0.0,
+      "score": 46.446209169668414
+    },
+    {
+      "scenario_id": "f7d087a654fcbb0a",
+      "file": "scenario_f7d087a654fcbb0a.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 3.647254705429077,
+      "ego_history_heading_abs_change_rad": 0.003915548324584961,
+      "score": 46.41514917400695
+    },
+    {
+      "scenario_id": "ea1cb30efb0a952",
+      "file": "scenario_ea1cb30efb0a952.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 3.6457302570343018,
+      "ego_history_heading_abs_change_rad": 0.0027208328247070312,
+      "score": 46.41484110597379
+    },
+    {
+      "scenario_id": "fa2a3cf91c0ada07",
+      "file": "scenario_fa2a3cf91c0ada07.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 3.7028872966766357,
+      "ego_history_heading_abs_change_rad": 0.000958561897277832,
+      "score": 46.38027527779098
+    },
+    {
+      "scenario_id": "66904adb367272b7",
+      "file": "scenario_66904adb367272b7.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 45,
+      "ego_future_min_distance_m": 7.934968948364258,
+      "ego_history_heading_abs_change_rad": 1.430511474609375e-05,
+      "score": 46.185555124673925
+    },
+    {
+      "scenario_id": "5bf132298fee2981",
+      "file": "scenario_5bf132298fee2981.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 4.165999412536621,
+      "ego_history_heading_abs_change_rad": 9.560585021972656e-05,
+      "score": 46.14325918472508
+    },
+    {
+      "scenario_id": "67fed869452d79cc",
+      "file": "scenario_67fed869452d79cc.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 4.303034782409668,
+      "ego_history_heading_abs_change_rad": 2.86102294921875e-06,
+      "score": 46.08201984674693
+    },
+    {
+      "scenario_id": "b299628cd0586040",
+      "file": "scenario_b299628cd0586040.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 4.609075546264648,
+      "ego_history_heading_abs_change_rad": 0.0048029422760009766,
+      "score": 45.96210420146588
+    },
+    {
+      "scenario_id": "507b3a5c8471d61",
+      "file": "scenario_507b3a5c8471d61.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 43,
+      "ego_future_min_distance_m": 3.04091739654541,
+      "ego_history_heading_abs_change_rad": 0.041817426681518555,
+      "score": 45.86594430683868
+    },
+    {
+      "scenario_id": "5cca48f5d9d46b6",
+      "file": "scenario_5cca48f5d9d46b6.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 5.095327377319336,
+      "ego_history_heading_abs_change_rad": 0.00047969818115234375,
+      "score": 45.7876852226577
+    },
+    {
+      "scenario_id": "21ddeec557eacfa3",
+      "file": "scenario_21ddeec557eacfa3.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 43,
+      "ego_future_min_distance_m": 3.2954235076904297,
+      "ego_history_heading_abs_change_rad": 0.13605797290802002,
+      "score": 45.77081005781702
+    },
+    {
+      "scenario_id": "11c4b7642342ed90",
+      "file": "scenario_11c4b7642342ed90.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 43,
+      "ego_future_min_distance_m": 3.1247940063476562,
+      "ego_history_heading_abs_change_rad": 0.00028896331787109375,
+      "score": 45.759066422806114
+    },
+    {
+      "scenario_id": "d951f142709f730c",
+      "file": "scenario_d951f142709f730c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 43,
+      "ego_future_min_distance_m": 3.532068967819214,
+      "ego_history_heading_abs_change_rad": 0.0002579689025878906,
+      "score": 45.48037427638941
+    },
+    {
+      "scenario_id": "ae89fe0d2686cae8",
+      "file": "scenario_ae89fe0d2686cae8.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 43,
+      "ego_future_min_distance_m": 3.7260215282440186,
+      "ego_history_heading_abs_change_rad": 0.0,
+      "score": 45.366291778961944
+    },
+    {
+      "scenario_id": "c401fb908fb05548",
+      "file": "scenario_c401fb908fb05548.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 43,
+      "ego_future_min_distance_m": 3.7993264198303223,
+      "ego_history_heading_abs_change_rad": 0.0022020339965820312,
+      "score": 45.32814778072466
+    },
+    {
+      "scenario_id": "3238a8bc8cfcb261",
+      "file": "scenario_3238a8bc8cfcb261.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 2.8486156463623047,
+      "ego_history_heading_abs_change_rad": 0.002285957569256425,
+      "score": 44.988594646314496
+    },
+    {
+      "scenario_id": "5fe861f8e75d1c00",
+      "file": "scenario_5fe861f8e75d1c00.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 44,
+      "ego_future_min_distance_m": 10.211997032165527,
+      "ego_history_heading_abs_change_rad": 0.005236625671386719,
+      "score": 44.9387693712437
+    },
+    {
+      "scenario_id": "1c33ce5ff8f9c293",
+      "file": "scenario_1c33ce5ff8f9c293.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 43,
+      "ego_future_min_distance_m": 4.66861629486084,
+      "ego_history_heading_abs_change_rad": 0.00272369384765625,
+      "score": 44.93747749051525
+    },
+    {
+      "scenario_id": "12ce667dde9214c7",
+      "file": "scenario_12ce667dde9214c7.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 3.042243003845215,
+      "ego_history_heading_abs_change_rad": 0.006827354431152344,
+      "score": 44.82989736660838
+    },
+    {
+      "scenario_id": "513871fcf476fbfa",
+      "file": "scenario_513871fcf476fbfa.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 3.170226573944092,
+      "ego_history_heading_abs_change_rad": 0.0,
+      "score": 44.724627430631294
+    },
+    {
+      "scenario_id": "2ceac63692278458",
+      "file": "scenario_2ceac63692278458.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 3.4403629302978516,
+      "ego_history_heading_abs_change_rad": 0.0030770301818847656,
+      "score": 44.540914325094235
+    },
+    {
+      "scenario_id": "63a3a10409aeee0c",
+      "file": "scenario_63a3a10409aeee0c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 3.488255739212036,
+      "ego_history_heading_abs_change_rad": 0.00014281272888183594,
+      "score": 44.50750459038051
+    },
+    {
+      "scenario_id": "9df01fbcf1078102",
+      "file": "scenario_9df01fbcf1078102.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 3.4959535598754883,
+      "ego_history_heading_abs_change_rad": 8.106231689453125e-06,
+      "score": 44.50253969228736
+    },
+    {
+      "scenario_id": "3bc57e24f731474",
+      "file": "scenario_3bc57e24f731474.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 3.656482219696045,
+      "ego_history_heading_abs_change_rad": 0.0842599868774414,
+      "score": 44.49014060212792
+    },
+    {
+      "scenario_id": "717d7085f0dc5d2a",
+      "file": "scenario_717d7085f0dc5d2a.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 3.5334506034851074,
+      "ego_history_heading_abs_change_rad": 0.0027021169662475586,
+      "score": 44.48196887465493
+    },
+    {
+      "scenario_id": "8fe8983629505ae6",
+      "file": "scenario_8fe8983629505ae6.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 3.5970265865325928,
+      "ego_history_heading_abs_change_rad": 0.004779640585184097,
+      "score": 44.4455741506504
+    },
+    {
+      "scenario_id": "e20f36e3f09ac172",
+      "file": "scenario_e20f36e3f09ac172.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 3.9123494625091553,
+      "ego_history_heading_abs_change_rad": 0.00024139881134033203,
+      "score": 44.26660767033357
+    },
+    {
+      "scenario_id": "8a18008c79efe803",
+      "file": "scenario_8a18008c79efe803.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 4.147476673126221,
+      "ego_history_heading_abs_change_rad": 0.0001957416534423828,
+      "score": 44.15190100094489
+    },
+    {
+      "scenario_id": "debcb752ce4488a4",
+      "file": "scenario_debcb752ce4488a4.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 43,
+      "ego_future_min_distance_m": 9.195086479187012,
+      "ego_history_heading_abs_change_rad": 0.0051000118255615234,
+      "score": 44.03655032652544
+    },
+    {
+      "scenario_id": "1b6d641bbf1d7e0f",
+      "file": "scenario_1b6d641bbf1d7e0f.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 41,
+      "ego_future_min_distance_m": 2.9406657218933105,
+      "ego_history_heading_abs_change_rad": 2.6226043701171875e-06,
+      "score": 43.90641690643583
+    },
+    {
+      "scenario_id": "b161fece768463c9",
+      "file": "scenario_b161fece768463c9.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 41,
+      "ego_future_min_distance_m": 3.2333757877349854,
+      "ego_history_heading_abs_change_rad": 0.018995285034179688,
+      "score": 43.69753625400182
+    },
+    {
+      "scenario_id": "f5f42006354049f3",
+      "file": "scenario_f5f42006354049f3.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 41,
+      "ego_future_min_distance_m": 3.4592931270599365,
+      "ego_history_heading_abs_change_rad": 0.0,
+      "score": 43.52570337155757
+    },
+    {
+      "scenario_id": "d32ba6e4c347b38",
+      "file": "scenario_d32ba6e4c347b38.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 42,
+      "ego_future_min_distance_m": 6.374989986419678,
+      "ego_history_heading_abs_change_rad": 0.0034487247467041016,
+      "score": 43.45799629787091
+    },
+    {
+      "scenario_id": "e357af904df59038",
+      "file": "scenario_e357af904df59038.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 41,
+      "ego_future_min_distance_m": 4.044050693511963,
+      "ego_history_heading_abs_change_rad": 0.0016303062438964844,
+      "score": 43.20230998049975
+    },
+    {
+      "scenario_id": "bb5c4a54c2c89884",
+      "file": "scenario_bb5c4a54c2c89884.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 2.932788848876953,
+      "ego_history_heading_abs_change_rad": 0.0001004934310913086,
+      "score": 42.913183831857665
+    },
+    {
+      "scenario_id": "7c255c8d3915e5c3",
+      "file": "scenario_7c255c8d3915e5c3.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 3.091137647628784,
+      "ego_history_heading_abs_change_rad": 0.0011510848999023438,
+      "score": 42.78578397320007
+    },
+    {
+      "scenario_id": "6fa1f2bdeffcf08c",
+      "file": "scenario_6fa1f2bdeffcf08c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 41,
+      "ego_future_min_distance_m": 5.219788074493408,
+      "ego_history_heading_abs_change_rad": 0.004792690277099609,
+      "score": 42.753109213505226
+    },
+    {
+      "scenario_id": "88288c4aac6c0142",
+      "file": "scenario_88288c4aac6c0142.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 3.4085910320281982,
+      "ego_history_heading_abs_change_rad": 0.1297740936279297,
+      "score": 42.68824079379096
+    },
+    {
+      "scenario_id": "af09cdf84386b022",
+      "file": "scenario_af09cdf84386b022.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 41,
+      "ego_future_min_distance_m": 5.864046096801758,
+      "ego_history_heading_abs_change_rad": 0.011014938354492188,
+      "score": 42.582342337291074
+    },
+    {
+      "scenario_id": "7542f5d16e47ad28",
+      "file": "scenario_7542f5d16e47ad28.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 3.4633491039276123,
+      "ego_history_heading_abs_change_rad": 0.00016105175018310547,
+      "score": 42.52327969151123
+    },
+    {
+      "scenario_id": "bff5f84a0626a7ca",
+      "file": "scenario_bff5f84a0626a7ca.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 3.6723504066467285,
+      "ego_history_heading_abs_change_rad": 0.0051116943359375,
+      "score": 42.401842319853294
+    },
+    {
+      "scenario_id": "61f2a60ecf303657",
+      "file": "scenario_61f2a60ecf303657.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 3.839768171310425,
+      "ego_history_heading_abs_change_rad": 0.0011496543884277344,
+      "score": 42.305420206467346
+    },
+    {
+      "scenario_id": "3b1ac84890af95e0",
+      "file": "scenario_3b1ac84890af95e0.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 4.542657852172852,
+      "ego_history_heading_abs_change_rad": 0.00013589859008789062,
+      "score": 41.98321710162889
+    },
+    {
+      "scenario_id": "bfc7353edb82e8d9",
+      "file": "scenario_bfc7353edb82e8d9.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 5.371675968170166,
+      "ego_history_heading_abs_change_rad": 0.0009613037109375,
+      "score": 41.70405255980359
+    },
+    {
+      "scenario_id": "2fd084d7c6f42f00",
+      "file": "scenario_2fd084d7c6f42f00.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 39,
+      "ego_future_min_distance_m": 3.2460856437683105,
+      "ego_history_heading_abs_change_rad": 0.0011506080627441406,
+      "score": 41.67060372551488
+    },
+    {
+      "scenario_id": "236bd850463f7bb2",
+      "file": "scenario_236bd850463f7bb2.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 2.255126714706421,
+      "ego_history_heading_abs_change_rad": 0.02441096305847168,
+      "score": 41.65400808707517
+    },
+    {
+      "scenario_id": "9cbbfd65c1255075",
+      "file": "scenario_9cbbfd65c1255075.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 39,
+      "ego_future_min_distance_m": 3.6434969902038574,
+      "ego_history_heading_abs_change_rad": 4.76837158203125e-06,
+      "score": 41.41342512891298
+    },
+    {
+      "scenario_id": "27f9c26d309f2976",
+      "file": "scenario_27f9c26d309f2976.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 39,
+      "ego_future_min_distance_m": 4.081272602081299,
+      "ego_history_heading_abs_change_rad": 0.0018849372863769531,
+      "score": 41.18468453656299
+    },
+    {
+      "scenario_id": "729d1c17d450ed2e",
+      "file": "scenario_729d1c17d450ed2e.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 9.481904029846191,
+      "ego_history_heading_abs_change_rad": 0.0042209625244140625,
+      "score": 41.006033840117674
+    },
+    {
+      "scenario_id": "e77d78b0e244eb8c",
+      "file": "scenario_e77d78b0e244eb8c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 40,
+      "ego_future_min_distance_m": 13.151822090148926,
+      "ego_history_heading_abs_change_rad": 0.2174668312072754,
+      "score": 40.94996978458344
+    },
+    {
+      "scenario_id": "1cf05d5d6b528ba1",
+      "file": "scenario_1cf05d5d6b528ba1.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 2.935689926147461,
+      "ego_history_heading_abs_change_rad": 0.000640869140625,
+      "score": 40.911264416363146
+    },
+    {
+      "scenario_id": "26b8a09a3899a6ee",
+      "file": "scenario_26b8a09a3899a6ee.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 2.9749648571014404,
+      "ego_history_heading_abs_change_rad": 0.002166748046875,
+      "score": 40.879893692411216
+    },
+    {
+      "scenario_id": "ec9f463aee432570",
+      "file": "scenario_ec9f463aee432570.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.014101505279541,
+      "ego_history_heading_abs_change_rad": 0.0034732818603515625,
+      "score": 40.84915089958885
+    },
+    {
+      "scenario_id": "ce2aaf31d004effd",
+      "file": "scenario_ce2aaf31d004effd.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.1323845386505127,
+      "ego_history_heading_abs_change_rad": 0.0036950111389160156,
+      "score": 40.75670750020626
+    },
+    {
+      "scenario_id": "50cc20249ca98e6b",
+      "file": "scenario_50cc20249ca98e6b.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.258171319961548,
+      "ego_history_heading_abs_change_rad": 0.003826618194580078,
+      "score": 40.664695202573625
+    },
+    {
+      "scenario_id": "392c06b4d2fa71c5",
+      "file": "scenario_392c06b4d2fa71c5.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.2712719440460205,
+      "ego_history_heading_abs_change_rad": 0.00010037422180175781,
+      "score": 40.65172564770221
+    },
+    {
+      "scenario_id": "184a727c89363909",
+      "file": "scenario_184a727c89363909.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.3469810485839844,
+      "ego_history_heading_abs_change_rad": 0.00043964385986328125,
+      "score": 40.599880575257444
+    },
+    {
+      "scenario_id": "2c37225bb4bd50e9",
+      "file": "scenario_2c37225bb4bd50e9.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.394397735595703,
+      "ego_history_heading_abs_change_rad": 0.0004792213439941406,
+      "score": 40.56827036106187
+    },
+    {
+      "scenario_id": "eeac59c191c0f243",
+      "file": "scenario_eeac59c191c0f243.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.4708025455474854,
+      "ego_history_heading_abs_change_rad": 0.00220644474029541,
+      "score": 40.52058903498345
+    },
+    {
+      "scenario_id": "7849626ebdee23c5",
+      "file": "scenario_7849626ebdee23c5.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.6087324619293213,
+      "ego_history_heading_abs_change_rad": 0.003996610641479492,
+      "score": 40.43783723975471
+    },
+    {
+      "scenario_id": "12505f99fd36164a",
+      "file": "scenario_12505f99fd36164a.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.7206716537475586,
+      "ego_history_heading_abs_change_rad": 0.00047957897186279297,
+      "score": 40.36977072985325
+    },
+    {
+      "scenario_id": "f5efabbbca5a7718",
+      "file": "scenario_f5efabbbca5a7718.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 3.7764294147491455,
+      "ego_history_heading_abs_change_rad": 0.009810447692871094,
+      "score": 40.34820985293281
+    },
+    {
+      "scenario_id": "fc2626b157cfe76c",
+      "file": "scenario_fc2626b157cfe76c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 39,
+      "ego_future_min_distance_m": 7.602183818817139,
+      "ego_history_heading_abs_change_rad": 2.6702880859375e-05,
+      "score": 40.23426184535877
+    },
+    {
+      "scenario_id": "b6e95acbf4cfb49f",
+      "file": "scenario_b6e95acbf4cfb49f.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 39,
+      "ego_future_min_distance_m": 8.48647689819336,
+      "ego_history_heading_abs_change_rad": 0.050299644470214844,
+      "score": 40.16308278666139
+    },
+    {
+      "scenario_id": "64501256474a0a5b",
+      "file": "scenario_64501256474a0a5b.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 4.316347122192383,
+      "ego_history_heading_abs_change_rad": 0.008346080780029297,
+      "score": 40.084608390430176
+    },
+    {
+      "scenario_id": "9a2f20407f2334de",
+      "file": "scenario_9a2f20407f2334de.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 4.627021312713623,
+      "ego_history_heading_abs_change_rad": 0.007092475891113281,
+      "score": 39.95754272566923
+    },
+    {
+      "scenario_id": "242c4ae0cbd46e1f",
+      "file": "scenario_242c4ae0cbd46e1f.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 6.128113269805908,
+      "ego_history_heading_abs_change_rad": 2.384185791015625e-06,
+      "score": 39.50872735506922
+    },
+    {
+      "scenario_id": "3bb894e73d0b070e",
+      "file": "scenario_3bb894e73d0b070e.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 37,
+      "ego_future_min_distance_m": 3.5352282524108887,
+      "ego_history_heading_abs_change_rad": 0.0006847381591796875,
+      "score": 39.47885929842734
+    },
+    {
+      "scenario_id": "404f452037b04114",
+      "file": "scenario_404f452037b04114.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 37,
+      "ego_future_min_distance_m": 3.580880641937256,
+      "ego_history_heading_abs_change_rad": 0.005882382392883301,
+      "score": 39.456333860251554
+    },
+    {
+      "scenario_id": "5eb1ac0cd2ca30b4",
+      "file": "scenario_5eb1ac0cd2ca30b4.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 6.450571060180664,
+      "ego_history_heading_abs_change_rad": 0.0003833770751953125,
+      "score": 39.439114081849844
+    },
+    {
+      "scenario_id": "49f66a10a23fe52",
+      "file": "scenario_49f66a10a23fe52.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 37,
+      "ego_future_min_distance_m": 3.9855456352233887,
+      "ego_history_heading_abs_change_rad": 0.003651142120361328,
+      "score": 39.23303432383934
+    },
+    {
+      "scenario_id": "73074884db820a2c",
+      "file": "scenario_73074884db820a2c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 8.157994270324707,
+      "ego_history_heading_abs_change_rad": 0.009695768356323242,
+      "score": 39.16469768771252
+    },
+    {
+      "scenario_id": "770592dc48245abd",
+      "file": "scenario_770592dc48245abd.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 9.68822193145752,
+      "ego_history_heading_abs_change_rad": 0.0020133256912231445,
+      "score": 38.98353886246066
+    },
+    {
+      "scenario_id": "53b0e55d396f6559",
+      "file": "scenario_53b0e55d396f6559.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 38,
+      "ego_future_min_distance_m": 10.39259147644043,
+      "ego_history_heading_abs_change_rad": 0.006848573684692383,
+      "score": 38.92490375106181
+    },
+    {
+      "scenario_id": "90b9cee5620b3661",
+      "file": "scenario_90b9cee5620b3661.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 37,
+      "ego_future_min_distance_m": 4.946527481079102,
+      "ego_history_heading_abs_change_rad": 0.003738880157470703,
+      "score": 38.8397711107373
+    },
+    {
+      "scenario_id": "9a90b4007f602578",
+      "file": "scenario_9a90b4007f602578.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 37,
+      "ego_future_min_distance_m": 6.065173149108887,
+      "ego_history_heading_abs_change_rad": 0.0005908012390136719,
+      "score": 38.523779873770536
+    },
+    {
+      "scenario_id": "2117268f45adb56",
+      "file": "scenario_2117268f45adb56.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 37,
+      "ego_future_min_distance_m": 6.09846305847168,
+      "ego_history_heading_abs_change_rad": 0.007503986358642578,
+      "score": 38.52300841691859
+    },
+    {
+      "scenario_id": "ceb1dbed72379c81",
+      "file": "scenario_ceb1dbed72379c81.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 36,
+      "ego_future_min_distance_m": 3.5163819789886475,
+      "ego_history_heading_abs_change_rad": 0.0009588003158569336,
+      "score": 38.49076182510636
+    },
+    {
+      "scenario_id": "62cc7d15beef5d7b",
+      "file": "scenario_62cc7d15beef5d7b.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 37,
+      "ego_future_min_distance_m": 6.948766231536865,
+      "ego_history_heading_abs_change_rad": 0.006762504577636719,
+      "score": 38.349266711202034
+    },
+    {
+      "scenario_id": "d757be8da860ef83",
+      "file": "scenario_d757be8da860ef83.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 36,
+      "ego_future_min_distance_m": 4.478183269500732,
+      "ego_history_heading_abs_change_rad": 0.029628515243530273,
+      "score": 38.038393451895395
+    },
+    {
+      "scenario_id": "a34c7efb29c4c31e",
+      "file": "scenario_a34c7efb29c4c31e.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 3.253793239593506,
+      "ego_history_heading_abs_change_rad": 0.0019183158874511719,
+      "score": 37.6658902934924
+    },
+    {
+      "scenario_id": "95050b42872ed5f9",
+      "file": "scenario_95050b42872ed5f9.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 36,
+      "ego_future_min_distance_m": 5.645592212677002,
+      "ego_history_heading_abs_change_rad": 0.023463726043701172,
+      "score": 37.650646209673546
+    },
+    {
+      "scenario_id": "ebd894f05ea1e6c9",
+      "file": "scenario_ebd894f05ea1e6c9.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 3.685840606689453,
+      "ego_history_heading_abs_change_rad": 0.0,
+      "score": 37.389006400296005
+    },
+    {
+      "scenario_id": "6334f391dd961352",
+      "file": "scenario_6334f391dd961352.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 4.145853519439697,
+      "ego_history_heading_abs_change_rad": 0.1584608554840088,
+      "score": 37.31091787078957
+    },
+    {
+      "scenario_id": "5c3c29d77d5c907c",
+      "file": "scenario_5c3c29d77d5c907c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 2.6337437629699707,
+      "ego_history_heading_abs_change_rad": 0.0001513957977294922,
+      "score": 37.19122276486289
+    },
+    {
+      "scenario_id": "4ce9bc8b28f1219",
+      "file": "scenario_4ce9bc8b28f1219.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 4.136359691619873,
+      "ego_history_heading_abs_change_rad": 0.00012540817260742188,
+      "score": 37.156989988389455
+    },
+    {
+      "scenario_id": "aa0cc12153a5b53",
+      "file": "scenario_aa0cc12153a5b53.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 4.420075416564941,
+      "ego_history_heading_abs_change_rad": 0.005412101745605469,
+      "score": 37.037901271796116
+    },
+    {
+      "scenario_id": "753bd9b43885c80a",
+      "file": "scenario_753bd9b43885c80a.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 3.460099935531616,
+      "ego_history_heading_abs_change_rad": 0.25721073150634766,
+      "score": 36.78239953047477
+    },
+    {
+      "scenario_id": "13769b8f42ef2ca",
+      "file": "scenario_13769b8f42ef2ca.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 36,
+      "ego_future_min_distance_m": 12.339861869812012,
+      "ego_history_heading_abs_change_rad": 0.0019826889038085938,
+      "score": 36.78080726672198
+    },
+    {
+      "scenario_id": "905623a7ab01cc26",
+      "file": "scenario_905623a7ab01cc26.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 5.201725482940674,
+      "ego_history_heading_abs_change_rad": 0.0040302276611328125,
+      "score": 36.7578852720542
+    },
+    {
+      "scenario_id": "75832ddcd916b783",
+      "file": "scenario_75832ddcd916b783.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 3.185711145401001,
+      "ego_history_heading_abs_change_rad": 0.0009949207305908203,
+      "score": 36.71417552699647
+    },
+    {
+      "scenario_id": "8b24658cb86b9663",
+      "file": "scenario_8b24658cb86b9663.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 3.1960911750793457,
+      "ego_history_heading_abs_change_rad": 0.006815433502197266,
+      "score": 36.71237639677722
+    },
+    {
+      "scenario_id": "d411d4e7b537bd7b",
+      "file": "scenario_d411d4e7b537bd7b.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 3.3055195808410645,
+      "ego_history_heading_abs_change_rad": 0.016247272491455078,
+      "score": 36.64400933955455
+    },
+    {
+      "scenario_id": "ff2ed1f5a984de3f",
+      "file": "scenario_ff2ed1f5a984de3f.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 3.4255473613739014,
+      "ego_history_heading_abs_change_rad": 0.002464771270751953,
+      "score": 36.54988022176225
+    },
+    {
+      "scenario_id": "8c9888c7da984fcc",
+      "file": "scenario_8c9888c7da984fcc.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 6.197134017944336,
+      "ego_history_heading_abs_change_rad": 0.005171060562133789,
+      "score": 36.49834709275829
+    },
+    {
+      "scenario_id": "2cac3aa457e27f65",
+      "file": "scenario_2cac3aa457e27f65.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 3.5087573528289795,
+      "ego_history_heading_abs_change_rad": 0.0009584426879882812,
+      "score": 36.4954970539968
+    },
+    {
+      "scenario_id": "5ff5bec732999ead",
+      "file": "scenario_5ff5bec732999ead.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 3.6679835319519043,
+      "ego_history_heading_abs_change_rad": 0.0021066665649414062,
+      "score": 36.40134839181161
+    },
+    {
+      "scenario_id": "d2a072c10443125a",
+      "file": "scenario_d2a072c10443125a.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 3.7159688472747803,
+      "ego_history_heading_abs_change_rad": 0.0024878978729248047,
+      "score": 36.374421933026916
+    },
+    {
+      "scenario_id": "10f6cde79e7c05c2",
+      "file": "scenario_10f6cde79e7c05c2.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 6.812421798706055,
+      "ego_history_heading_abs_change_rad": 9.584426879882812e-05,
+      "score": 36.36763183648543
+    },
+    {
+      "scenario_id": "17196e483a54f95c",
+      "file": "scenario_17196e483a54f95c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 3.939654588699341,
+      "ego_history_heading_abs_change_rad": 6.67572021484375e-06,
+      "score": 36.25243415632961
+    },
+    {
+      "scenario_id": "4004c20a6d68eaea",
+      "file": "scenario_4004c20a6d68eaea.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 4.084108352661133,
+      "ego_history_heading_abs_change_rad": 0.007576346397399902,
+      "score": 36.18902565576961
+    },
+    {
+      "scenario_id": "479a282ad1aa6896",
+      "file": "scenario_479a282ad1aa6896.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 8.220758438110352,
+      "ego_history_heading_abs_change_rad": 0.033288002014160156,
+      "score": 36.17997725742333
+    },
+    {
+      "scenario_id": "58e908325a16fae6",
+      "file": "scenario_58e908325a16fae6.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 4.465822696685791,
+      "ego_history_heading_abs_change_rad": 0.00019598007202148438,
+      "score": 36.01396099159248
+    },
+    {
+      "scenario_id": "c7a6ea254d0cf4d2",
+      "file": "scenario_c7a6ea254d0cf4d2.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 35,
+      "ego_future_min_distance_m": 10.117634773254395,
+      "ego_history_heading_abs_change_rad": 0.008530616760253906,
+      "score": 35.950359961388855
+    },
+    {
+      "scenario_id": "e37839af84894d6e",
+      "file": "scenario_e37839af84894d6e.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 5.222480297088623,
+      "ego_history_heading_abs_change_rad": 1.0013580322265625e-05,
+      "score": 35.747504016327284
+    },
+    {
+      "scenario_id": "95b45496aa3a9311",
+      "file": "scenario_95b45496aa3a9311.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 33,
+      "ego_future_min_distance_m": 3.268921375274658,
+      "ego_history_heading_abs_change_rad": 3.5762786865234375e-07,
+      "score": 35.65327937416645
+    },
+    {
+      "scenario_id": "7cd60b66e6786807",
+      "file": "scenario_7cd60b66e6786807.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 33,
+      "ego_future_min_distance_m": 3.3082973957061768,
+      "ego_history_heading_abs_change_rad": 0.004950046539306641,
+      "score": 35.63079539445644
+    },
+    {
+      "scenario_id": "3b1de399c07343f5",
+      "file": "scenario_3b1de399c07343f5.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 33,
+      "ego_future_min_distance_m": 3.5244033336639404,
+      "ego_history_heading_abs_change_rad": 0.0036438782699406147,
+      "score": 35.48848428090814
+    },
+    {
+      "scenario_id": "2053a7b44dfda2c",
+      "file": "scenario_2053a7b44dfda2c.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 6.658689498901367,
+      "ego_history_heading_abs_change_rad": 0.051439523696899414,
+      "score": 35.44834324490658
+    },
+    {
+      "scenario_id": "99c3d17e0cf79e69",
+      "file": "scenario_99c3d17e0cf79e69.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 6.412107467651367,
+      "ego_history_heading_abs_change_rad": 1.1444091796875e-05,
+      "score": 35.44674820951391
+    },
+    {
+      "scenario_id": "ea0cfd511220b98d",
+      "file": "scenario_ea0cfd511220b98d.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 33,
+      "ego_future_min_distance_m": 3.651444673538208,
+      "ego_history_heading_abs_change_rad": 0.0026702880859375,
+      "score": 35.41147030503935
+    },
+    {
+      "scenario_id": "eee13ba8aea4616f",
+      "file": "scenario_eee13ba8aea4616f.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 33,
+      "ego_future_min_distance_m": 4.452631950378418,
+      "ego_history_heading_abs_change_rad": 0.010067462921142578,
+      "score": 35.029195898103154
+    },
+    {
+      "scenario_id": "ceb861d0b3f44755",
+      "file": "scenario_ceb861d0b3f44755.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 10.107709884643555,
+      "ego_history_heading_abs_change_rad": 0.0008635520935058594,
+      "score": 34.94357410024647
+    },
+    {
+      "scenario_id": "f4727434af63b635",
+      "file": "scenario_f4727434af63b635.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 10.624604225158691,
+      "ego_history_heading_abs_change_rad": 0.002020120620727539,
+      "score": 34.90092850402053
+    },
+    {
+      "scenario_id": "9718c94d4c49ec2d",
+      "file": "scenario_9718c94d4c49ec2d.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 11.108536720275879,
+      "ego_history_heading_abs_change_rad": 0.00839543342590332,
+      "score": 34.8698304481021
+    },
+    {
+      "scenario_id": "4ebb1edc37dddf40",
+      "file": "scenario_4ebb1edc37dddf40.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 32,
+      "ego_future_min_distance_m": 3.2547953128814697,
+      "ego_history_heading_abs_change_rad": 0.08010411262512207,
+      "score": 34.7433651339898
+    },
+    {
+      "scenario_id": "f798a165bd744db8",
+      "file": "scenario_f798a165bd744db8.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 34,
+      "ego_future_min_distance_m": 13.591910362243652,
+      "ego_history_heading_abs_change_rad": 0.0018024444580078125,
+      "score": 34.71142943916221
+    },
+    {
+      "scenario_id": "da3a8f0bf8e39136",
+      "file": "scenario_da3a8f0bf8e39136.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 33,
+      "ego_future_min_distance_m": 6.387233734130859,
+      "ego_history_heading_abs_change_rad": 0.24642562866210938,
+      "score": 34.698387386609035
+    },
+    {
+      "scenario_id": "cd10ba162f286ec5",
+      "file": "scenario_cd10ba162f286ec5.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 32,
+      "ego_future_min_distance_m": 3.322965621948242,
+      "ego_history_heading_abs_change_rad": 0.0,
+      "score": 34.61577031783609
+    },
+    {
+      "scenario_id": "873cb8c798d6ebb4",
+      "file": "scenario_873cb8c798d6ebb4.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 32,
+      "ego_future_min_distance_m": 3.4691598415374756,
+      "ego_history_heading_abs_change_rad": 1.6689300537109375e-06,
+      "score": 34.51942653445183
+    },
+    {
+      "scenario_id": "ebe9dfdfc1e54c2",
+      "file": "scenario_ebe9dfdfc1e54c2.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 33,
+      "ego_future_min_distance_m": 6.1884918212890625,
+      "ego_history_heading_abs_change_rad": 0.007703542709350586,
+      "score": 34.50280890684699
+    },
+    {
+      "scenario_id": "ced56cac4d2fd6e8",
+      "file": "scenario_ced56cac4d2fd6e8.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 32,
+      "ego_future_min_distance_m": 3.876396894454956,
+      "ego_history_heading_abs_change_rad": 0.0012712478637695312,
+      "score": 34.28625596044099
+    },
+    {
+      "scenario_id": "e60769b5e45df36",
+      "file": "scenario_e60769b5e45df36.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 33,
+      "ego_future_min_distance_m": 7.7784929275512695,
+      "ego_history_heading_abs_change_rad": 0.0004787445068359375,
+      "score": 34.20842807628913
+    },
+    {
+      "scenario_id": "36c1c9cb1ff1e406",
+      "file": "scenario_36c1c9cb1ff1e406.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 33,
+      "ego_future_min_distance_m": 7.930261135101318,
+      "ego_history_heading_abs_change_rad": 0.00011491775512695312,
+      "score": 34.18631779329391
+    },
+    {
+      "scenario_id": "decff016c765f5c3",
+      "file": "scenario_decff016c765f5c3.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 32,
+      "ego_future_min_distance_m": 4.566880226135254,
+      "ego_history_heading_abs_change_rad": 9.584426879882812e-05,
+      "score": 33.97369686771898
+    },
+    {
+      "scenario_id": "ab6a4946363bbfa8",
+      "file": "scenario_ab6a4946363bbfa8.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 3.0463509559631348,
+      "ego_history_heading_abs_change_rad": 0.01378774642944336,
+      "score": 33.833587626411756
+    },
+    {
+      "scenario_id": "381c5c767f7442ea",
+      "file": "scenario_381c5c767f7442ea.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 3.0555343627929688,
+      "ego_history_heading_abs_change_rad": 0.000579833984375,
+      "score": 33.81309659789064
+    },
+    {
+      "scenario_id": "acdb401c2095902",
+      "file": "scenario_acdb401c2095902.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 32,
+      "ego_future_min_distance_m": 5.314419746398926,
+      "ego_history_heading_abs_change_rad": 5.7220458984375e-06,
+      "score": 33.71986779533246
+    },
+    {
+      "scenario_id": "33f822321e5abc11",
+      "file": "scenario_33f822321e5abc11.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 3.2174556255340576,
+      "ego_history_heading_abs_change_rad": 0.0012478828430175781,
+      "score": 33.69125981770327
+    },
+    {
+      "scenario_id": "9e65ca1a5bbd85a7",
+      "file": "scenario_9e65ca1a5bbd85a7.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 3.361847400665283,
+      "ego_history_heading_abs_change_rad": 0.0005767345428466797,
+      "score": 33.590011003301704
+    },
+    {
+      "scenario_id": "55d6ba1945b81317",
+      "file": "scenario_55d6ba1945b81317.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 3.4407060146331787,
+      "ego_history_heading_abs_change_rad": 8.630752563476562e-05,
+      "score": 33.53770265415657
+    },
+    {
+      "scenario_id": "9257bf7032cb8c3d",
+      "file": "scenario_9257bf7032cb8c3d.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 3.56417179107666,
+      "ego_history_heading_abs_change_rad": 0.002593994140625,
+      "score": 33.463119905460644
+    },
+    {
+      "scenario_id": "f009d1ee29480fb8",
+      "file": "scenario_f009d1ee29480fb8.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 4.33340311050415,
+      "ego_history_heading_abs_change_rad": 0.3873591423034668,
+      "score": 33.45629479103253
+    },
+    {
+      "scenario_id": "be8928300bbf6ed6",
+      "file": "scenario_be8928300bbf6ed6.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 3.6453096866607666,
+      "ego_history_heading_abs_change_rad": 0.00011372566223144531,
+      "score": 33.4124787251167
+    },
+    {
+      "scenario_id": "edbaa67f0a32a85d",
+      "file": "scenario_edbaa67f0a32a85d.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 3.8163044452667236,
+      "ego_history_heading_abs_change_rad": 0.00010037422180175781,
+      "score": 33.316897098550655
+    },
+    {
+      "scenario_id": "7bc86b1cfe062dc3",
+      "file": "scenario_7bc86b1cfe062dc3.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 3.8307111263275146,
+      "ego_history_heading_abs_change_rad": 0.0011496543884277344,
+      "score": 33.31023924921442
+    },
+    {
+      "scenario_id": "fbd5f3b3dab4fd59",
+      "file": "scenario_fbd5f3b3dab4fd59.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 32,
+      "ego_future_min_distance_m": 7.433874130249023,
+      "ego_history_heading_abs_change_rad": 0.0018682479858398438,
+      "score": 33.26228652987836
+    },
+    {
+      "scenario_id": "7f22398e8c6503e5",
+      "file": "scenario_7f22398e8c6503e5.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 4.258573532104492,
+      "ego_history_heading_abs_change_rad": 0.00805974006652832,
+      "score": 33.10952984082957
+    },
+    {
+      "scenario_id": "e3e1a5247143aebb",
+      "file": "scenario_e3e1a5247143aebb.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 4.7053728103637695,
+      "ego_history_heading_abs_change_rad": 0.001547098159790039,
+      "score": 32.9226390860555
+    },
+    {
+      "scenario_id": "157582425783d174",
+      "file": "scenario_157582425783d174.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 3.0822865962982178,
+      "ego_history_heading_abs_change_rad": 0.0,
+      "score": 32.7915131107415
+    },
+    {
+      "scenario_id": "cb4a966412de9cf9",
+      "file": "scenario_cb4a966412de9cf9.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 3.1107394695281982,
+      "ego_history_heading_abs_change_rad": 0.003651261329650879,
+      "score": 32.77316705841004
+    },
+    {
+      "scenario_id": "7abbfc3c171bfb38",
+      "file": "scenario_7abbfc3c171bfb38.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 3.2081499099731445,
+      "ego_history_heading_abs_change_rad": 0.0001456737518310547,
+      "score": 32.69690827579896
+    },
+    {
+      "scenario_id": "328a59e843b64148",
+      "file": "scenario_328a59e843b64148.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 3.279325485229492,
+      "ego_history_heading_abs_change_rad": 0.001077413558959961,
+      "score": 32.647052214904434
+    },
+    {
+      "scenario_id": "be8941129a0ee510",
+      "file": "scenario_be8941129a0ee510.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 3.3493058681488037,
+      "ego_history_heading_abs_change_rad": 0.0009593963623046875,
+      "score": 32.598830374282066
+    },
+    {
+      "scenario_id": "5280c657e11a8bb8",
+      "file": "scenario_5280c657e11a8bb8.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 3.4301018714904785,
+      "ego_history_heading_abs_change_rad": 0.0020132064819335938,
+      "score": 32.5464765122658
+    },
+    {
+      "scenario_id": "375119963848257d",
+      "file": "scenario_375119963848257d.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 3.5298385620117188,
+      "ego_history_heading_abs_change_rad": 0.002483844757080078,
+      "score": 32.48397282902248
+    },
+    {
+      "scenario_id": "704fff68d4887a58",
+      "file": "scenario_704fff68d4887a58.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 3.6710922718048096,
+      "ego_history_heading_abs_change_rad": 0.0027587413787841797,
+      "score": 32.400212297512425
+    },
+    {
+      "scenario_id": "5b788f5d4a51e108",
+      "file": "scenario_5b788f5d4a51e108.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 29,
+      "ego_future_min_distance_m": 2.5620882511138916,
+      "ego_history_heading_abs_change_rad": 1.0013580322265625e-05,
+      "score": 32.26575521095088
+    },
+    {
+      "scenario_id": "4c375036b3058bf3",
+      "file": "scenario_4c375036b3058bf3.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 4.2825727462768555,
+      "ego_history_heading_abs_change_rad": 0.0012269021244719625,
+      "score": 32.092151709862065
+    },
+    {
+      "scenario_id": "899f76b0dcee85ff",
+      "file": "scenario_899f76b0dcee85ff.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 4.461358547210693,
+      "ego_history_heading_abs_change_rad": 0.0003027915954589844,
+      "score": 32.01587975601825
+    },
+    {
+      "scenario_id": "c79ab83edfc8c560",
+      "file": "scenario_c79ab83edfc8c560.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 4.871435165405273,
+      "ego_history_heading_abs_change_rad": 0.032759666442871094,
+      "score": 31.89445950867591
+    },
+    {
+      "scenario_id": "f504cdce0c032213",
+      "file": "scenario_f504cdce0c032213.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 29,
+      "ego_future_min_distance_m": 3.2012276649475098,
+      "ego_history_heading_abs_change_rad": 0.029685020446777344,
+      "score": 31.731491260226363
+    },
+    {
+      "scenario_id": "f29634528cc51bf5",
+      "file": "scenario_f29634528cc51bf5.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 31,
+      "ego_future_min_distance_m": 14.063338279724121,
+      "ego_history_heading_abs_change_rad": 0.0045070648193359375,
+      "score": 31.69116281695019
+    },
+    {
+      "scenario_id": "81f80d0098ebe2e",
+      "file": "scenario_81f80d0098ebe2e.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 5.727424621582031,
+      "ego_history_heading_abs_change_rad": 0.005410194396972656,
+      "score": 31.611210442117926
+    },
+    {
+      "scenario_id": "f761c4167a3623da",
+      "file": "scenario_f761c4167a3623da.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 29,
+      "ego_future_min_distance_m": 3.3369088172912598,
+      "ego_history_heading_abs_change_rad": 0.0023932456970214844,
+      "score": 31.608657943709755
+    },
+    {
+      "scenario_id": "8d9375ae3c7efc4a",
+      "file": "scenario_8d9375ae3c7efc4a.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 6.205634593963623,
+      "ego_history_heading_abs_change_rad": 0.020830631256103516,
+      "score": 31.512113799146277
+    },
+    {
+      "scenario_id": "e7eb9340940813d0",
+      "file": "scenario_e7eb9340940813d0.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 29,
+      "ego_future_min_distance_m": 3.491065263748169,
+      "ego_history_heading_abs_change_rad": 5.364418029785156e-05,
+      "score": 31.505650355622848
+    },
+    {
+      "scenario_id": "dcca71a8a5b17f5c",
+      "file": "scenario_dcca71a8a5b17f5c.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 6.484694004058838,
+      "ego_history_heading_abs_change_rad": 0.00021457672119140625,
+      "score": 31.431916523032505
+    },
+    {
+      "scenario_id": "6632a504d4b7ef03",
+      "file": "scenario_6632a504d4b7ef03.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 6.764770030975342,
+      "ego_history_heading_abs_change_rad": 0.006160259246826172,
+      "score": 31.382666323081228
+    },
+    {
+      "scenario_id": "8816d57387a047a2",
+      "file": "scenario_8816d57387a047a2.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 29,
+      "ego_future_min_distance_m": 3.982874631881714,
+      "ego_history_heading_abs_change_rad": 0.0006289482116699219,
+      "score": 31.23134044946158
+    },
+    {
+      "scenario_id": "17cab94e58c40d22",
+      "file": "scenario_17cab94e58c40d22.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 30,
+      "ego_future_min_distance_m": 7.754476070404053,
+      "ego_history_heading_abs_change_rad": 0.0004923343658447266,
+      "score": 31.211956261901406
+    },
+    {
+      "scenario_id": "a4a1ebc808ec9b61",
+      "file": "scenario_a4a1ebc808ec9b61.pkl",
+      "shard": "validation-00001",
+      "valid_vehicle_count": 29,
+      "ego_future_min_distance_m": 4.028334617614746,
+      "ego_history_heading_abs_change_rad": 0.0022072792053222656,
+      "score": 31.210524650695724
+    },
+    {
+      "scenario_id": "89a65d434b6c64d3",
+      "file": "scenario_89a65d434b6c64d3.pkl",
+      "shard": "validation-00000",
+      "valid_vehicle_count": 29,
+      "ego_future_min_distance_m": 4.150718688964844,
+      "ego_history_heading_abs_change_rad": 0.00200808048248291,
+      "score": 31.15221338611145
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# Formal Training Config — CoSolv-Flow (CFM x1-prediction)
+# Usage:
+#   python -u scripts/train_cfm.py --cfg configs/cfm_x1_formal.yaml --num_gpus 1
+rollout_add_noise: false
+flow_target: x1
+lambda_act: 0.5
+model_name: CoSolvFlow_x1_formal
+train_data_path: ./data/womd/processed/train
+val_data_path: ./data/womd/processed/val
+anchor_path: ./vbd/data/cluster_64_center_dict.pkl
+log_dir: ./runs/cfm_x1_formal
+use_wandb: false
+username: null
+project: null
+init_from: null
+agents_len: 32
+future_len: 80
+action_len: 2
+encoder_layers: 6
+prediction_type: sample
+encoder_version: v2
+diffusion_steps: 50
+schedule_type: cosine
+schedule_s: 0
+schedule_e: 1
+schedule_tau: 1
+action_mean: [0.0, 0.0]
+action_std: [1.0, 0.15]
+clamp_value: 5.0
+seed: 20261224
+batch_size: 8
+num_workers: 6
+lr: 0.0002
+weight_decay: 0.01
+epochs: 12
+lr_warmup_step: 1000
+lr_step_freq: 2000
+lr_step_gamma: 0.96
+train_encoder: true
+train_denoiser: true
+with_predictor: false
+train_predictor: false
+save_top_k: 2
+precision: bf16-mixed
+num_gpus: 1
+time_sampling: logit_normal
+vel_loss: smooth_l1
+lambda_traj: 0.5
+state_perturb_xy: 0.0
+state_perturb_yaw: 0.0
