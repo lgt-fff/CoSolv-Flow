@@ -320,6 +320,8 @@ def main():
         {'group_name': 'soft_b2_s42', 'mode': 'soft_penalty', 'alpha': 5.0, 'beta_soft': 2.0, 'base_seed': 42},
         {'group_name': 'soft_b5_s42', 'mode': 'soft_penalty', 'alpha': 5.0, 'beta_soft': 5.0, 'base_seed': 42},
         {'group_name': 'soft_b10_s42', 'mode': 'soft_penalty', 'alpha': 5.0, 'beta_soft': 10.0, 'base_seed': 42},
+        {'group_name': 'soft_b20_s42', 'mode': 'soft_penalty', 'alpha': 5.0, 'beta_soft': 20.0, 'base_seed': 42},
+        {'group_name': 'soft_b50_s42', 'mode': 'soft_penalty', 'alpha': 5.0, 'beta_soft': 50.0, 'base_seed': 42},
         {'group_name': 'cosolv_s42', 'mode': 'cosolv_cbf', 'alpha': 5.0, 'beta_soft': 2.0, 'base_seed': 42},
         {'group_name': 'cosolv_s43', 'mode': 'cosolv_cbf', 'alpha': 5.0, 'beta_soft': 2.0, 'base_seed': 43},
         {'group_name': 'cosolv_s44', 'mode': 'cosolv_cbf', 'alpha': 5.0, 'beta_soft': 2.0, 'base_seed': 44},

@@ -56,7 +56,9 @@ Evaluated across 300 interactive Waymo Open Motion Dataset (WOMD v1.2) validatio
 | Soft-Penalty ($\beta_{\text{soft}}=2.0$, Seed 42) | 87.0% | 42.0% | 54.0% | 44.0% | 36 | 13.5% |
 | Soft-Penalty ($\beta_{\text{soft}}=5.0$, Seed 42) | 87.0% | 47.0% | 59.0% | 39.0% | 29 | 9.9% |
 | Soft-Penalty ($\beta_{\text{soft}}=10.0$, Seed 42) | 83.0% | 60.0% | 76.0% | 22.0% | 16 | 6.1% |
-| **CoSolv-CBF (Seed 42)** | 86.0% | **68.0% ($p \le 0.0215$)** | **81.0%** | **16.0%** | **13** | **5.9%** |
+| Soft-Penalty ($\beta_{\text{soft}}=20.0$, Seed 42) | 81.0% | 57.0% | 75.0% | 22.0% | 16 | 7.6% |
+| Soft-Penalty ($\beta_{\text{soft}}=50.0$, Seed 42) | 77.0% | 58.0% | 80.0% | **16.0%** | 15 | **5.5%** |
+| **CoSolv-CBF (Seed 42)** | 86.0% | **68.0% ($p \le 0.0215$)** | **81.0%** | **16.0%** | **13** | 5.9% |
 | Soft-Penalty ($\beta_{\text{soft}}=2.0$, 3-Seed Mean ± SD) | 85.0±1.7% | 39.0±2.6% | 53.0±1.0% | 44.7±1.2% | 37.7 | 13.4±0.4% |
 | **CoSolv-CBF (3-Seed Mean ± SD, Seeds 42–44)** | 85.0±1.0% | **62.7±4.6%** | **76.7±3.8%** | **20.0±3.6%** | **17.0** | **7.9±1.8%** |
 
