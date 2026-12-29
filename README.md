@@ -20,7 +20,7 @@ Inference-time adversarial traffic guidance that minimizes ego clearance often t
 
 ## Main Benchmark Results (300 Interactive WOMD Scenarios, Paper Table II, IV & V)
 
-Evaluated across 300 interactive Waymo Open Motion Dataset (WOMD) validation scenarios under both a **Nested Frenet MPC Oracle** and the independent **Waymax Native IDM** planner (paired per-scenario seeds and initial noise, $\alpha = 5$), including the external **CAT (CoRL'23)** adversarial simulator (official pretrained 31.2M DenseTNT prior + factorized safety-critical resampling):
+Evaluated across 300 interactive Waymo Open Motion Dataset (WOMD v1.2) validation scenarios under both a **Nested Frenet MPC Oracle** and the independent **Waymax Native IDM** planner (paired scenes; CFM and VBD share per-scenario seeds and initial noise, $\alpha = 5$), including a Waymax adaptation of the external **CAT (CoRL'23)** adversarial simulator (pretrained 31.2M DenseTNT prior + factorized safety-critical resampling):
 
 ### Nested Frenet MPC Oracle ($N = 300$)
 
@@ -29,7 +29,7 @@ Evaluated across 300 interactive Waymo Open Motion Dataset (WOMD) validation sce
 | VBD-DDPM-50 (Unguided) | 81.7% | 54.0% | 72.0% | 25.3% | 73.3% | 57 | 10.3% | 0.000 |
 | VBD-DDIM-8 (Unguided) | 79.3% | 54.0% | 73.7% | 23.3% | 75.3% | 59 | 9.8% | 0.000 |
 | CFM-$x_1$-E8 (Unguided) | 79.3% | 51.7% | 71.3% | 25.0% | 74.0% | 68 | 10.3% | 0.000 |
-| CAT (CoRL'23, Official) | **88.3%** | 42.0% | 53.3% | 46.0% | 53.3% | 90 | 58.7% | -- |
+| CAT (Waymax adapt.) | **88.3%** | 42.0% | 53.3% | 46.0% | 53.3% | 90 | 58.7% | -- |
 | CFM-$x_1$-E8 + Hard-Coll | 85.0% | 38.3% | 52.3% | 44.0% | 55.3% | 113 | 13.3% | 0.328 |
 | CFM-$x_1$-E8 + Soft-Penalty | 87.7% | 37.7% | 49.0% | 47.3% | 52.0% | 120 | 15.0% | 0.389 |
 | **CFM-$x_1$-E8 + CoSolv-CBF** | 87.7% | **58.0% (+20.3 / +16.0 pp)** | **69.3%** | **25.7%** | **72.7%** | **59 (-50.8%)** | **9.3%** | 0.393 |
@@ -41,7 +41,7 @@ Evaluated across 300 interactive Waymo Open Motion Dataset (WOMD) validation sce
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | VBD-DDIM-8 (Unguided) | 80.3% | 54.3% | 71.0% | 19.7% | 72.0% | 9.5% | 0.000 |
 | CFM-$x_1$-E8 (Unguided) | 80.0% | 51.0% | 67.7% | 22.7% | 69.0% | 10.3% | 0.000 |
-| CAT (CoRL'23, Official) | **90.0%** | 39.3% | 47.3% | 47.7% | 47.3% | 62.7% | -- |
+| CAT (Waymax adapt.) | **90.0%** | 39.3% | 47.3% | 47.7% | 47.3% | 62.7% | -- |
 | CFM-$x_1$-E8 + Hard-Coll | 86.0% | 36.0% | 46.7% | 45.0% | 48.7% | 14.5% | 0.294 |
 | CFM-$x_1$-E8 + Soft-Penalty | 88.3% | 32.0% | 40.7% | 51.3% | 42.7% | 16.1% | 0.351 |
 | **CFM-$x_1$-E8 + CoSolv-CBF** | 85.3% | 55.3% (+23.3 / +16.0 pp) | 66.7% | 23.3% | 69.0% | **9.2%** | 0.351 |
@@ -56,9 +56,9 @@ Evaluated across 300 interactive Waymo Open Motion Dataset (WOMD) validation sce
 | Soft-Penalty ($\beta_{\text{soft}}=2.0$, Seed 42) | 87.0% | 42.0% | 54.0% | 44.0% | 36 | 13.5% |
 | Soft-Penalty ($\beta_{\text{soft}}=5.0$, Seed 42) | 87.0% | 47.0% | 59.0% | 39.0% | 29 | 9.9% |
 | Soft-Penalty ($\beta_{\text{soft}}=10.0$, Seed 42) | 83.0% | 60.0% | 76.0% | 22.0% | 16 | 6.1% |
-| **CoSolv-CBF (Seed 42)** | **86.0%** | **68.0% ($p \le 0.0215$)** | **81.0%** | **16.0%** | **13** | **5.9%** |
+| **CoSolv-CBF (Seed 42)** | 86.0% | **68.0% ($p \le 0.0215$)** | **81.0%** | **16.0%** | **13** | **5.9%** |
 | Soft-Penalty ($\beta_{\text{soft}}=2.0$, 3-Seed Mean ± SD) | 85.0±1.7% | 39.0±2.6% | 53.0±1.0% | 44.7±1.2% | 37.7 | 13.4±0.4% |
-| **CoSolv-CBF (3-Seed Mean ± SD, Seeds 42–44)** | **85.0±1.0%** | **62.7±4.6%** | **76.7±3.8%** | **20.0±3.6%** | **17.0** | **7.9±1.8%** |
+| **CoSolv-CBF (3-Seed Mean ± SD, Seeds 42–44)** | 85.0±1.0% | **62.7±4.6%** | **76.7±3.8%** | **20.0±3.6%** | **17.0** | **7.9±1.8%** |
 
 ### Single-GPU Runtime Highlights (Isolated RTX 3090, Paper Table V)
 
@@ -129,9 +129,24 @@ python scripts/check_env.py
 
 ### Data Preparation (Waymo Open Motion Dataset)
 
-1. Download Waymo Open Motion Dataset v1.1 (`tf_example` format) following the official [Waymo Open Dataset](https://waymo.com/open/) terms of use.
+1. Download Waymo Open Motion Dataset **v1.2** (`tf_example` format) following the official [Waymo Open Dataset](https://waymo.com/open/) terms of use.
 2. For training, extract preprocessed `.pkl` scene files using `VBD/script/extract_data.py` and flatten splits with `scripts/build_flat_splits.py`.
 3. For closed-loop evaluation, place the validation `validation_tfexample.tfrecord-*` shards under `./data/womd/tfrecord/validation` (or pass `--tfrecord-dir`).
+
+### Optional External Baseline Setup (CAT, CoRL'23)
+
+To reproduce the Waymax-adapted CAT baseline (`scripts/eval_cat_external.py`):
+
+```bash
+# 1. Place upstream metadriverse/cat advgen/ under ./external_baselines/cat/advgen
+git clone https://github.com/metadriverse/cat.git external_baselines/cat
+
+# 2. Download the official pretrained DenseTNT weights (densetnt.bin) from metadriverse/cat
+#    and save to ./external_baselines/cat/advgen/pretrained/densetnt.bin
+
+# 3. Compile the Cython helper extension (requires gcc/g++ and cython)
+python -c "from setuptools import setup; from Cython.Build import cythonize; import numpy as np; setup(script_args=['build_ext','--inplace'], ext_modules=cythonize('external_baselines/cat/advgen/utils_cython.pyx', language_level=3), include_dirs=[np.get_include()])"
+```
 
 ---
 
@@ -159,7 +174,27 @@ python -u scripts/eval_step5_formal.py \
   --out-dir ./runs/eval_formal_300
 ```
 
-### 3. Statistical Analysis & Runtime Profiling
+### 3. Supplemental Experiments: External CAT Baseline & Top-100 $\beta_{\text{soft}}$ / 3-Seed Suite
+
+```bash
+# Waymax-adapted CAT (CoRL'23) across 300 scenes on Oracle + Waymax IDM
+python -u scripts/eval_cat_external.py \
+  --tfrecord-dir ./data/womd/tfrecord/validation \
+  --id-json ./splits/val_300_interactive_ids.json \
+  --cat-root ./external_baselines/cat \
+  --ego-planners oracle,idm \
+  --out-dir ./runs/external_cat_300
+
+# Top-100 Oracle beta_soft sweep (seed 42) + 3-seed stability (seeds 42, 43, 44)
+python -u scripts/eval_p0_p1_rebuttal.py \
+  --tfrecord-dir ./data/womd/tfrecord/validation \
+  --id-json ./splits/val_300_interactive_ids.json \
+  --cfm-ckpt /path/to/cfm_x1.ckpt \
+  --cfm-cfg ./configs/cfm_x1_formal.yaml \
+  --out-dir ./runs/p0_p1_top100
+```
+
+### 4. Statistical Analysis & Runtime Profiling
 
 ```bash
 # Merge sharded JSONL logs (optional when running across multiple shard workers)
